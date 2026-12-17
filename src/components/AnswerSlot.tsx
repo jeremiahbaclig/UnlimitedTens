@@ -26,7 +26,7 @@ export function AnswerSlot({ rank, answer, state }: Props) {
       }`}
     >
       <span className="w-7 shrink-0 text-right text-lg font-black tabular-nums">{rank}</span>
-      <span className="min-w-0 flex-1 truncate text-base font-semibold sm:text-lg">
+      <span className="min-w-0 flex-1 text-base leading-tight font-semibold sm:text-lg">
         {state === 'empty' ? <span aria-hidden>&nbsp;</span> : answer}
       </span>
       {state === 'found' && <Check aria-hidden className="size-5 shrink-0" />}
