@@ -9,7 +9,7 @@ export function HistoricalRound({ round, onOpen }: { round: Round; onOpen: (id: 
       <button
         type="button"
         onClick={() => onOpen(round.id)}
-        className="flex w-full items-center gap-3 rounded-xl border border-stone-200 bg-white px-4 py-3 text-left hover:border-amber-400 focus-visible:outline-2 focus-visible:outline-amber-500 dark:border-stone-800 dark:bg-stone-900"
+        className="flex w-full items-center gap-3 rounded-xl border border-stone-200 bg-white px-4 py-3 text-left hover:border-green-400 focus-visible:outline-2 focus-visible:outline-green-500 dark:border-stone-800 dark:bg-stone-900"
       >
         <div className="min-w-0 flex-1">
           <p className="truncate font-bold">{round.question.title}</p>

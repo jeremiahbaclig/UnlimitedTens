@@ -94,6 +94,24 @@ describe('arcade flow', () => {
     expect(loadHistory()).toHaveLength(0)
   })
 
+  it('lets the player pick an option from a modal, fill the input, then submit', async () => {
+    const user = userEvent.setup()
+    render(<App questions={pool} />)
+    await user.click(screen.getByRole('button', { name: /play/i }))
+    await user.click(screen.getByRole('button', { name: /choose from a list/i }))
+    const dialog = screen.getByRole('dialog', { name: /choose an answer/i })
+    expect(within(dialog).getAllByRole('button', { name: /^(Alpha|Bravo|Charlie|Delta|Echo|Foxtrot|Golf|Hotel|India|Juliet)[12]$/ })).toHaveLength(20)
+    await user.type(within(dialog).getByLabelText('Filter options'), 'bravo')
+    const title = screen.getByRole('heading', { level: 1 }).textContent!.replace('Title ', '')
+    await user.click(within(dialog).getByRole('button', { name: `Bravo${title}` }))
+    expect(screen.queryByRole('dialog')).toBeNull()
+    expect(screen.getByLabelText('Your guess')).toHaveValue(`Bravo${title}`)
+    await user.click(screen.getByRole('button', { name: /submit/i }))
+    expect(screen.getByLabelText(`Position 2: Bravo${title}`)).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: /choose from a list/i }))
+    expect(screen.queryByRole('button', { name: `Bravo${title}` })).toBeNull()
+  })
+
   it('shows saved history after a reload (re-render)', async () => {
     const user = userEvent.setup()
     const first = render(<App questions={pool} />)

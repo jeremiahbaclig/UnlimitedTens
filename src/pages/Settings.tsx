@@ -28,8 +28,8 @@ export function Settings({ settings, historyCount, onTheme, onClearHistory, onBa
           {themes.map((t) => (
             <label
               key={t}
-              className={`cursor-pointer rounded-xl border-2 px-4 py-2 font-semibold capitalize has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-amber-500 ${
-                settings.theme === t ? 'border-amber-500 bg-amber-100 text-stone-950 dark:bg-amber-950 dark:text-amber-100' : 'border-stone-300 dark:border-stone-700'
+              className={`cursor-pointer rounded-xl border-2 px-4 py-2 font-semibold capitalize has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-green-500 ${
+                settings.theme === t ? 'border-green-500 bg-green-100 text-stone-950 dark:bg-green-950 dark:text-green-100' : 'border-stone-300 dark:border-stone-700'
               }`}
             >
               <input type="radio" name="theme" className="sr-only" checked={settings.theme === t} onChange={() => onTheme(t)} />

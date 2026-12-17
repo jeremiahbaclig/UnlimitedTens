@@ -9,7 +9,7 @@ export function ResultsSummary({ round, showDate = false }: { round: HistoricalR
   return (
     <section aria-label="Results" className="animate-fade-up space-y-4 rounded-2xl border-2 border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900">
       <div className="flex items-center gap-3">
-        {won ? <Trophy aria-hidden className="size-8 text-amber-500" /> : <XCircle aria-hidden className="size-8 text-rose-500" />}
+        {won ? <Trophy aria-hidden className="size-8 text-green-500" /> : <XCircle aria-hidden className="size-8 text-rose-500" />}
         <div>
           <h2 className="text-xl font-black">{won ? 'You got all ten!' : 'Out of guesses'}</h2>
           {showDate && <p className="text-sm text-stone-500">Played {formatDateTime(round.completedAt)}</p>}

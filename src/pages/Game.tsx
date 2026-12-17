@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Home as HomeIcon, Play, X } from 'lucide-react'
 import type { HistoricalRound, Question } from '../types'
 import {
@@ -14,19 +14,26 @@ import {
 import { GameBoard } from '../components/GameBoard'
 import { GameHeader } from '../components/GameHeader'
 import { GuessInput } from '../components/GuessInput'
+import { buildOptions } from '../engine/optionPool'
 import { ResultsSummary } from '../components/ResultsSummary'
 
 interface Props {
   question: Question
+  pool?: Question[]
   onComplete: (round: HistoricalRound) => void
   onPlayAgain: () => void
   onHome: () => void
 }
 
-export function Game({ question, onComplete, onPlayAgain, onHome }: Props) {
+export function Game({ question, pool = [], onComplete, onPlayAgain, onHome }: Props) {
   const [game, setGame] = useState<GameState>(() => createGame(question))
   const status = getStatus(game)
   const found = foundRanks(game)
+  const options = useMemo(() => {
+    const done = game.question.answers.filter((a) => found.has(a.rank)).map((a) => a.answer)
+    return buildOptions(pool, game.question, [...game.guesses.map((g) => g.text), ...done])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pool, game.question, game.guesses])
   const remaining = remainingIncorrect(game)
   const finished = status !== 'playing'
   const round = finished ? toHistoricalRound(game) : null
@@ -65,7 +72,7 @@ export function Game({ question, onComplete, onPlayAgain, onHome }: Props) {
               key={i}
               aria-hidden
               className={`grid size-6 place-items-center rounded-full ${
-                i < remaining ? 'bg-amber-400 text-stone-950' : 'bg-rose-500 text-white'
+                i < remaining ? 'bg-green-400 text-stone-950' : 'bg-rose-500 text-white'
               }`}
             >
               {i >= remaining && <X className="size-4" />}
@@ -74,7 +81,7 @@ export function Game({ question, onComplete, onPlayAgain, onHome }: Props) {
         </p>
       </div>
 
-      <GuessInput disabled={finished} onGuess={handleGuess} />
+      <GuessInput disabled={finished} onGuess={handleGuess} options={options} />
       <GameBoard question={game.question} found={found} reveal={finished} />
 
       {round && (
@@ -85,7 +92,7 @@ export function Game({ question, onComplete, onPlayAgain, onHome }: Props) {
               ref={playAgainRef}
               type="button"
               onClick={onPlayAgain}
-              className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-amber-500 px-6 py-4 text-lg font-black uppercase tracking-wide text-stone-950 hover:bg-amber-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
+              className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-green-500 px-6 py-4 text-lg font-black uppercase tracking-wide text-stone-950 hover:bg-green-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-600"
             >
               <Play aria-hidden className="size-5 fill-current" /> Play again
             </button>

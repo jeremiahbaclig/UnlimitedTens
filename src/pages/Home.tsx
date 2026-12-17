@@ -17,7 +17,7 @@ export function Home({ history, onPlay, onOpenRound, onStats }: Props) {
     <div className="space-y-10">
       <section className="flex flex-col items-center gap-5 py-8 text-center sm:py-14">
         <h1 className="text-5xl font-black tracking-tight sm:text-7xl">
-          Top <span className="text-amber-500">10</span> Arcade
+          Top <span className="text-green-500">10</span> Arcade
         </h1>
         <p className="max-w-md text-stone-600 dark:text-stone-400">
           Name all ten before you run out of guesses. Unlimited rounds, no sign-in, works offline.
@@ -26,7 +26,7 @@ export function Home({ history, onPlay, onOpenRound, onStats }: Props) {
           type="button"
           autoFocus
           onClick={onPlay}
-          className="inline-flex items-center gap-3 rounded-2xl bg-amber-500 px-14 py-5 text-3xl font-black uppercase tracking-wider text-stone-950 shadow-lg shadow-amber-500/30 transition hover:-translate-y-0.5 hover:bg-amber-400 focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-amber-600 active:translate-y-0"
+          className="inline-flex items-center gap-3 rounded-2xl bg-green-500 px-14 py-5 text-3xl font-black uppercase tracking-wider text-stone-950 shadow-lg shadow-green-500/30 transition hover:-translate-y-0.5 hover:bg-green-400 focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-green-600 active:translate-y-0"
         >
           <Play aria-hidden className="size-7 fill-current" /> Play
         </button>

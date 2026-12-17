@@ -49,7 +49,7 @@ export default function App({ questions = allQuestions }: { questions?: Question
     <div className="min-h-screen">
       <nav className="mx-auto flex max-w-2xl items-center justify-between px-4 pt-4">
         <button type="button" onClick={home} className="text-lg font-black tracking-tight">
-          Top <span className="text-amber-500">10</span>
+          Top <span className="text-green-500">10</span>
         </button>
         <div className="flex gap-1">
           <button type="button" aria-label="Statistics" onClick={() => setView({ name: 'stats' })} className="rounded-lg p-2 hover:bg-stone-200 dark:hover:bg-stone-800">
@@ -64,7 +64,7 @@ export default function App({ questions = allQuestions }: { questions?: Question
         {view.name === 'home' && (
           <Home history={history} onPlay={play} onOpenRound={(id) => setView({ name: 'round', id, from: 'home' })} onStats={() => setView({ name: 'stats' })} />
         )}
-        {view.name === 'game' && <Game key={view.key} question={view.question} onComplete={complete} onPlayAgain={play} onHome={home} />}
+        {view.name === 'game' && <Game key={view.key} question={view.question} pool={questions} onComplete={complete} onPlayAgain={play} onHome={home} />}
         {view.name === 'round' &&
           (openRound ? <HistoricalResults round={openRound} onBack={home} /> : <p>Round not found.</p>)}
         {view.name === 'stats' && <Statistics history={history} onBack={home} />}

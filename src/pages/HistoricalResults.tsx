@@ -13,7 +13,7 @@ export function HistoricalResults({ round, onBack }: { round: HistoricalRound; o
         <ArrowLeft aria-hidden className="size-4" /> Back
       </button>
       <header className="space-y-2">
-        <p className="text-xs font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400">
+        <p className="text-xs font-bold uppercase tracking-widest text-green-600 dark:text-green-400">
           {q.category} · Past round
         </p>
         <h1 className="text-2xl font-black sm:text-3xl">{q.title}</h1>
