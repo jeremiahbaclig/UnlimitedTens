@@ -1,17 +1,21 @@
 import { Play } from 'lucide-react'
 import type { HistoricalRound as Round } from '../types'
 import { computeStats } from '../engine/stats'
+import { InProgressRound } from '../components/InProgressRound'
+import type { GameState } from '../engine/gameEngine'
 import { HistoricalRound } from '../components/HistoricalRound'
 import { pct } from '../utils/format'
 
 interface Props {
   history: Round[]
+  active: GameState[]
+  onResume: (sessionId: string) => void
   onPlay: () => void
   onOpenRound: (id: string) => void
   onStats: () => void
 }
 
-export function Home({ history, onPlay, onOpenRound, onStats }: Props) {
+export function Home({ history, active, onResume, onPlay, onOpenRound, onStats }: Props) {
   const stats = computeStats(history)
   return (
     <div className="space-y-10">
@@ -41,12 +45,15 @@ export function Home({ history, onPlay, onOpenRound, onStats }: Props) {
         <h2 id="history-heading" className="text-sm font-bold uppercase tracking-widest text-stone-500">
           Historical rounds
         </h2>
-        {history.length === 0 ? (
+        {history.length === 0 && active.length === 0 ? (
           <p className="rounded-xl border border-dashed border-stone-300 p-6 text-center text-stone-500 dark:border-stone-700">
             No rounds yet. Press Play to get started.
           </p>
         ) : (
           <ul className="grid gap-2">
+            {active.map((g) => (
+              <InProgressRound key={g.sessionId} game={g} onResume={onResume} />
+            ))}
             {history.map((r) => (
               <HistoricalRound key={r.id} round={r} onOpen={onOpenRound} />
             ))}

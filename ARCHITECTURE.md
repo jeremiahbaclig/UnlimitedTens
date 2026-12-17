@@ -46,3 +46,10 @@ localStorage:
 `engine/optionPool.ts` builds the picker list from the question's own answers plus the list in
 `data/optionSets.json` for its id or `optionGroup` (up to 50 valid candidates). It never borrows
 answers from other questions. Guessed answers are excluded; the list is sorted alphabetically.
+
+## Resumable rounds
+
+Every round is written to `top10arcade.active` as soon as it starts and after each guess
+(`saveActive` in `storage/historyStorage.ts`). Home lists these as "Resume" entries above completed
+history; opening one restores the exact game. On win/loss the entry moves to `top10arcade.history`.
+In-progress rounds are excluded from statistics but count as "played" for question selection.

@@ -1,9 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Home as HomeIcon, Play, X } from 'lucide-react'
-import type { HistoricalRound, Question } from '../types'
+import type { HistoricalRound } from '../types'
 import {
   MAX_INCORRECT,
-  createGame,
   foundRanks,
   getStatus,
   remainingIncorrect,
@@ -19,14 +18,15 @@ import { optionSets } from '../data'
 import { ResultsSummary } from '../components/ResultsSummary'
 
 interface Props {
-  question: Question
+  initial: GameState
+  onProgress: (game: GameState) => void
   onComplete: (round: HistoricalRound) => void
   onPlayAgain: () => void
   onHome: () => void
 }
 
-export function Game({ question, onComplete, onPlayAgain, onHome }: Props) {
-  const [game, setGame] = useState<GameState>(() => createGame(question))
+export function Game({ initial, onProgress, onComplete, onPlayAgain, onHome }: Props) {
+  const [game, setGame] = useState<GameState>(initial)
   const status = getStatus(game)
   const found = foundRanks(game)
   const options = useMemo(() => {
@@ -39,6 +39,11 @@ export function Game({ question, onComplete, onPlayAgain, onHome }: Props) {
   const round = finished ? toHistoricalRound(game) : null
   const saved = useRef(false)
   const playAgainRef = useRef<HTMLButtonElement>(null)
+
+  // Persist every in-progress state (including the empty start) so the round can be resumed.
+  useEffect(() => {
+    if (!finished) onProgress(game)
+  }, [game, finished, onProgress])
 
   useEffect(() => {
     if (round && !saved.current) {

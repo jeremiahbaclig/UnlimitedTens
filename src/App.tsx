@@ -2,7 +2,8 @@ import { useCallback, useState } from 'react'
 import { BarChart3, SettingsIcon } from 'lucide-react'
 import { questions as allQuestions } from './data'
 import { selectQuestion } from './engine/questionSelector'
-import { clearHistory, loadHistory, saveRound } from './storage/historyStorage'
+import { createGame, type GameState } from './engine/gameEngine'
+import { clearHistory, loadActive, loadHistory, removeActive, saveActive, saveRound } from './storage/historyStorage'
 import { applyTheme, loadSettings, saveSettings } from './storage/settingsStorage'
 import type { HistoricalRound, Question, Settings as SettingsType, ThemeSetting } from './types'
 import { Game } from './pages/Game'
@@ -13,7 +14,7 @@ import { Statistics } from './pages/Statistics'
 
 type View =
   | { name: 'home' }
-  | { name: 'game'; question: Question; key: number }
+  | { name: 'game'; game: GameState; key: number }
   | { name: 'round'; id: string; from: 'home' | 'stats' }
   | { name: 'stats' }
   | { name: 'settings' }
@@ -21,19 +22,33 @@ type View =
 export default function App({ questions = allQuestions }: { questions?: Question[] }) {
   const [view, setView] = useState<View>({ name: 'home' })
   const [history, setHistory] = useState<HistoricalRound[]>(loadHistory)
+  const [active, setActive] = useState<GameState[]>(loadActive)
   const [settings, setSettings] = useState<SettingsType>(loadSettings)
 
   const home = () => setView({ name: 'home' })
 
   const play = useCallback(() => {
     // Oldest first so the selector can replay the cycle.
-    const played = loadHistory().reverse().map((r) => r.question.id)
-    setView((v) => ({ name: 'game', question: selectQuestion(questions, played), key: (v.name === 'game' ? v.key : 0) + 1 }))
+    const played = [...loadHistory().reverse().map((r) => r.question.id), ...loadActive().map((g) => g.question.id)]
+    const game = createGame(selectQuestion(questions, played))
+    setView((v) => ({ name: 'game', game, key: (v.name === 'game' ? v.key : 0) + 1 }))
   }, [questions])
+
+  const resume = (id: string) => {
+    const game = active.find((g) => g.sessionId === id)
+    if (game) setView((v) => ({ name: 'game', game, key: (v.name === 'game' ? v.key : 0) + 1 }))
+  }
+
+  const progress = useCallback((game: GameState) => {
+    saveActive(game)
+    setActive(loadActive())
+  }, [])
 
   const complete = useCallback((round: HistoricalRound) => {
     saveRound(round)
+    removeActive(round.id)
     setHistory(loadHistory())
+    setActive(loadActive())
   }, [])
 
   function changeTheme(theme: ThemeSetting) {
@@ -62,9 +77,9 @@ export default function App({ questions = allQuestions }: { questions?: Question
       </nav>
       <main className="mx-auto max-w-2xl px-4 py-6">
         {view.name === 'home' && (
-          <Home history={history} onPlay={play} onOpenRound={(id) => setView({ name: 'round', id, from: 'home' })} onStats={() => setView({ name: 'stats' })} />
+          <Home history={history} active={active} onResume={resume} onPlay={play} onOpenRound={(id) => setView({ name: 'round', id, from: 'home' })} onStats={() => setView({ name: 'stats' })} />
         )}
-        {view.name === 'game' && <Game key={view.key} question={view.question} onComplete={complete} onPlayAgain={play} onHome={home} />}
+        {view.name === 'game' && <Game key={view.key} initial={view.game} onProgress={progress} onComplete={complete} onPlayAgain={play} onHome={home} />}
         {view.name === 'round' &&
           (openRound ? <HistoricalResults round={openRound} onBack={home} /> : <p>Round not found.</p>)}
         {view.name === 'stats' && <Statistics history={history} onBack={home} />}
@@ -76,6 +91,7 @@ export default function App({ questions = allQuestions }: { questions?: Question
             onClearHistory={() => {
               clearHistory()
               setHistory([])
+              setActive([])
             }}
             onBack={home}
           />
