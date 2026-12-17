@@ -1,6 +1,7 @@
 [
   {
     "id": "science-largest-moons",
+    "optionGroup": "solar-system",
     "title": "Largest Moons in the Solar System",
     "category": "Science",
     "description": "Name the ten largest natural satellites in the Solar System.",
@@ -22,6 +23,7 @@
   },
   {
     "id": "science-largest-solar-system-bodies",
+    "optionGroup": "solar-system",
     "title": "Largest Bodies in the Solar System",
     "category": "Science",
     "description": "Name the ten largest bodies in the Solar System, counting the Sun, planets and moons.",
@@ -43,6 +45,7 @@
   },
   {
     "id": "science-first-ten-elements",
+    "optionGroup": "elements",
     "title": "The First Ten Chemical Elements",
     "category": "Science",
     "description": "Name the elements with atomic numbers 1 through 10.",
@@ -64,6 +67,7 @@
   },
   {
     "id": "science-elements-11-to-20",
+    "optionGroup": "elements",
     "title": "Elements 11 Through 20",
     "category": "Science",
     "description": "Name the elements with atomic numbers 11 through 20.",
@@ -85,6 +89,7 @@
   },
   {
     "id": "science-crust-elements",
+    "optionGroup": "elements",
     "title": "Most Abundant Elements in Earth's Crust",
     "category": "Science",
     "description": "Name the ten most abundant chemical elements in Earth's crust.",

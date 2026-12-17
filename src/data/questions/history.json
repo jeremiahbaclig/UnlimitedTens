@@ -1,6 +1,7 @@
 [
   {
     "id": "history-first-us-presidents",
+    "optionGroup": "us-presidents",
     "title": "The First Ten U.S. Presidents",
     "category": "History",
     "description": "Name the first ten presidents of the United States in the order they served.",
@@ -22,6 +23,7 @@
   },
   {
     "id": "history-modern-us-presidents",
+    "optionGroup": "us-presidents",
     "title": "U.S. Presidents from Truman to Clinton",
     "category": "History",
     "description": "Name the ten U.S. presidents who served from 1945 to 2001, in the order they served.",
@@ -43,6 +45,7 @@
   },
   {
     "id": "history-first-us-states",
+    "optionGroup": "us-states",
     "title": "The First Ten U.S. States",
     "category": "History",
     "description": "Name the first ten states to ratify the Constitution and join the Union.",
@@ -64,6 +67,7 @@
   },
   {
     "id": "history-last-us-states",
+    "optionGroup": "us-states",
     "title": "The Last Ten U.S. States Admitted",
     "category": "History",
     "description": "Name the ten most recently admitted U.S. states, starting with the newest.",

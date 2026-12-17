@@ -29,3 +29,4 @@ export function validateQuestions(questions: Question[]): string[] {
 }
 
 export const questions: Question[] = Object.values(modules).flat()
+export { default as optionSets } from './optionSets.json'

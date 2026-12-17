@@ -15,6 +15,7 @@ import { GameBoard } from '../components/GameBoard'
 import { GameHeader } from '../components/GameHeader'
 import { GuessInput } from '../components/GuessInput'
 import { buildOptions } from '../engine/optionPool'
+import { optionSets } from '../data'
 import { ResultsSummary } from '../components/ResultsSummary'
 
 interface Props {
@@ -31,7 +32,7 @@ export function Game({ question, pool = [], onComplete, onPlayAgain, onHome }: P
   const found = foundRanks(game)
   const options = useMemo(() => {
     const done = game.question.answers.filter((a) => found.has(a.rank)).map((a) => a.answer)
-    return buildOptions(pool, game.question, [...game.guesses.map((g) => g.text), ...done])
+    return buildOptions(pool, game.question, [...game.guesses.map((g) => g.text), ...done], optionSets)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pool, game.question, game.guesses])
   const remaining = remainingIncorrect(game)

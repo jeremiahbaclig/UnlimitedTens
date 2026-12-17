@@ -33,3 +33,12 @@ Questions live in `src/data/questions/*.json` (arrays of questions). Any new `*.
 npm test
 ```
 `src/data/questions.test.ts` runs `validateQuestions`, which checks ids, answer counts, ranks, required fields and ambiguous aliases.
+
+## Option groups (pick-from-list modal)
+
+The "choose from a list" modal only offers answers relevant to the question. Add an optional
+`"optionGroup"` (e.g. `"us-states"`) to questions that share an answer universe. The modal
+then lists answers from every question in that group, plus any complete list defined for
+the group in `src/data/optionSets.json` (e.g. all 50 states). Questions without a group
+(or whose group has fewer than 25 options and no complete list) are padded with answers
+from the same category.

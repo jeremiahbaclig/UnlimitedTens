@@ -22,6 +22,7 @@
   },
   {
     "id": "sports-summer-olympic-hosts",
+    "optionGroup": "olympic-hosts",
     "title": "Recent Summer Olympic Host Cities",
     "category": "Sports",
     "description": "Name the host cities of the ten most recent Summer Olympics from 1988 to 2024, starting with the latest.",
@@ -43,6 +44,7 @@
   },
   {
     "id": "sports-winter-olympic-hosts",
+    "optionGroup": "olympic-hosts",
     "title": "Recent Winter Olympic Host Cities",
     "category": "Sports",
     "description": "Name the host cities of the ten most recent Winter Olympics from 1992 to 2026, starting with the latest.",
@@ -64,6 +66,7 @@
   },
   {
     "id": "sports-world-cup-hosts",
+    "optionGroup": "countries",
     "title": "FIFA World Cup Hosts, 1986–2022",
     "category": "Sports",
     "description": "Name the host countries of the ten men's FIFA World Cups from 1986 to 2022, starting with the most recent.",

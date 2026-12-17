@@ -40,3 +40,8 @@ localStorage:
   top10arcade.history   { version: 1, data: HistoricalRound[] }
   top10arcade.settings  { version: 1, data: { theme: 'system'|'light'|'dark' } }
 ```
+
+## Option scoping
+
+`engine/optionPool.ts` builds the picker list from the question's `optionGroup`, `data/optionSets.json`
+(complete lists), and a same-category fallback. Guessed answers are excluded; the list is sorted alphabetically.

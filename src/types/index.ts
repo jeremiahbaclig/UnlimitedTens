@@ -14,6 +14,8 @@ export interface Question {
   metric: string
   difficulty: Difficulty
   source: string
+  /** Questions sharing a group offer the same choices in the pick-from-list modal. Defaults to the category. */
+  optionGroup?: string
   answers: QuestionAnswer[]
 }
 

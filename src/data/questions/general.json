@@ -85,6 +85,7 @@
   },
   {
     "id": "general-chinese-zodiac",
+    "optionGroup": "chinese-zodiac",
     "title": "The Chinese Zodiac",
     "category": "General Knowledge",
     "description": "Name the first ten animals of the Chinese zodiac, in order.",
@@ -106,6 +107,7 @@
   },
   {
     "id": "general-western-zodiac",
+    "optionGroup": "western-zodiac",
     "title": "The Western Zodiac",
     "category": "General Knowledge",
     "description": "Name the first ten signs of the Western zodiac, starting with Aries.",
