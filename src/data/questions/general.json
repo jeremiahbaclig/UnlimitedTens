@@ -1,0 +1,149 @@
+[
+  {
+    "id": "general-common-us-surnames",
+    "title": "Most Common U.S. Surnames",
+    "category": "General Knowledge",
+    "description": "Name the ten most common surnames in the United States.",
+    "metric": "Number of people with the surname in the 2010 U.S. Census",
+    "difficulty": "Easy",
+    "source": "U.S. Census Bureau, Frequently Occurring Surnames from the 2010 Census",
+    "answers": [
+      { "rank": 1, "answer": "Smith" },
+      { "rank": 2, "answer": "Johnson" },
+      { "rank": 3, "answer": "Williams" },
+      { "rank": 4, "answer": "Brown" },
+      { "rank": 5, "answer": "Jones" },
+      { "rank": 6, "answer": "Garcia", "aliases": ["García"] },
+      { "rank": 7, "answer": "Miller" },
+      { "rank": 8, "answer": "Davis" },
+      { "rank": 9, "answer": "Rodriguez", "aliases": ["Rodríguez"] },
+      { "rank": 10, "answer": "Martinez", "aliases": ["Martínez"] }
+    ]
+  },
+  {
+    "id": "general-common-english-letters",
+    "title": "Most Common Letters in English",
+    "category": "General Knowledge",
+    "description": "Name the ten most frequently used letters in English text.",
+    "metric": "Relative frequency of the letter in typical English text",
+    "difficulty": "Medium",
+    "source": "Lewand, Cryptological Mathematics (2000) / Wikipedia: Letter frequency",
+    "answers": [
+      { "rank": 1, "answer": "E" },
+      { "rank": 2, "answer": "T" },
+      { "rank": 3, "answer": "A" },
+      { "rank": 4, "answer": "O" },
+      { "rank": 5, "answer": "I" },
+      { "rank": 6, "answer": "N" },
+      { "rank": 7, "answer": "S" },
+      { "rank": 8, "answer": "H" },
+      { "rank": 9, "answer": "R" },
+      { "rank": 10, "answer": "D" }
+    ]
+  },
+  {
+    "id": "general-most-spoken-languages",
+    "title": "Most Spoken Languages in the World",
+    "category": "General Knowledge",
+    "description": "Name the ten languages with the most speakers worldwide, native and non-native combined.",
+    "metric": "Total number of speakers (L1 + L2)",
+    "difficulty": "Medium",
+    "source": "Ethnologue, 26th edition (2023)",
+    "answers": [
+      { "rank": 1, "answer": "English" },
+      { "rank": 2, "answer": "Mandarin Chinese", "aliases": ["Mandarin", "Chinese", "Standard Chinese"] },
+      { "rank": 3, "answer": "Hindi" },
+      { "rank": 4, "answer": "Spanish", "aliases": ["Español", "Espanol"] },
+      { "rank": 5, "answer": "French", "aliases": ["Français", "Francais"] },
+      { "rank": 6, "answer": "Arabic", "aliases": ["Standard Arabic", "Modern Standard Arabic"] },
+      { "rank": 7, "answer": "Bengali", "aliases": ["Bangla"] },
+      { "rank": 8, "answer": "Portuguese" },
+      { "rank": 9, "answer": "Russian" },
+      { "rank": 10, "answer": "Urdu" }
+    ]
+  },
+  {
+    "id": "general-most-traded-currencies",
+    "title": "Most Traded Currencies",
+    "category": "General Knowledge",
+    "description": "Name the ten most traded currencies in the world's foreign-exchange markets.",
+    "metric": "Share of daily foreign-exchange turnover",
+    "difficulty": "Hard",
+    "source": "Bank for International Settlements Triennial Survey (2022)",
+    "answers": [
+      { "rank": 1, "answer": "U.S. Dollar", "aliases": ["US Dollar", "USD", "United States Dollar", "American Dollar", "Dollar"] },
+      { "rank": 2, "answer": "Euro", "aliases": ["EUR"] },
+      { "rank": 3, "answer": "Japanese Yen", "aliases": ["Yen", "JPY"] },
+      { "rank": 4, "answer": "British Pound", "aliases": ["Pound Sterling", "Pound", "Sterling", "GBP", "British Pound Sterling"] },
+      { "rank": 5, "answer": "Chinese Yuan", "aliases": ["Yuan", "Renminbi", "RMB", "CNY"] },
+      { "rank": 6, "answer": "Australian Dollar", "aliases": ["AUD"] },
+      { "rank": 7, "answer": "Canadian Dollar", "aliases": ["CAD"] },
+      { "rank": 8, "answer": "Swiss Franc", "aliases": ["Franc", "CHF"] },
+      { "rank": 9, "answer": "Hong Kong Dollar", "aliases": ["HKD"] },
+      { "rank": 10, "answer": "Singapore Dollar", "aliases": ["SGD"] }
+    ]
+  },
+  {
+    "id": "general-chinese-zodiac",
+    "title": "The Chinese Zodiac",
+    "category": "General Knowledge",
+    "description": "Name the first ten animals of the Chinese zodiac, in order.",
+    "metric": "Position in the twelve-year zodiac cycle",
+    "difficulty": "Easy",
+    "source": "Encyclopaedia Britannica: Chinese zodiac",
+    "answers": [
+      { "rank": 1, "answer": "Rat", "aliases": ["Mouse"] },
+      { "rank": 2, "answer": "Ox", "aliases": ["Cow", "Bull", "Buffalo"] },
+      { "rank": 3, "answer": "Tiger" },
+      { "rank": 4, "answer": "Rabbit", "aliases": ["Hare", "Cat"] },
+      { "rank": 5, "answer": "Dragon" },
+      { "rank": 6, "answer": "Snake" },
+      { "rank": 7, "answer": "Horse" },
+      { "rank": 8, "answer": "Goat", "aliases": ["Sheep", "Ram"] },
+      { "rank": 9, "answer": "Monkey" },
+      { "rank": 10, "answer": "Rooster", "aliases": ["Rooster", "Chicken", "Cock"] }
+    ]
+  },
+  {
+    "id": "general-western-zodiac",
+    "title": "The Western Zodiac",
+    "category": "General Knowledge",
+    "description": "Name the first ten signs of the Western zodiac, starting with Aries.",
+    "metric": "Order of the signs through the year, starting at the spring equinox",
+    "difficulty": "Easy",
+    "source": "Encyclopaedia Britannica: Zodiac",
+    "answers": [
+      { "rank": 1, "answer": "Aries" },
+      { "rank": 2, "answer": "Taurus" },
+      { "rank": 3, "answer": "Gemini" },
+      { "rank": 4, "answer": "Cancer" },
+      { "rank": 5, "answer": "Leo" },
+      { "rank": 6, "answer": "Virgo" },
+      { "rank": 7, "answer": "Libra" },
+      { "rank": 8, "answer": "Scorpio" },
+      { "rank": 9, "answer": "Sagittarius" },
+      { "rank": 10, "answer": "Capricorn" }
+    ]
+  },
+  {
+    "id": "general-monopoly-first-squares",
+    "title": "The First Ten Squares After GO in Monopoly",
+    "category": "General Knowledge",
+    "description": "Name the ten squares that follow GO on a standard U.S. Monopoly board, in order, ending at Jail.",
+    "metric": "Position on the board, moving clockwise from GO",
+    "difficulty": "Hard",
+    "source": "Hasbro: Monopoly Classic Game rules",
+    "answers": [
+      { "rank": 1, "answer": "Mediterranean Avenue", "aliases": ["Mediterranean"] },
+      { "rank": 2, "answer": "Community Chest" },
+      { "rank": 3, "answer": "Baltic Avenue", "aliases": ["Baltic"] },
+      { "rank": 4, "answer": "Income Tax" },
+      { "rank": 5, "answer": "Reading Railroad", "aliases": ["Reading"] },
+      { "rank": 6, "answer": "Oriental Avenue", "aliases": ["Oriental"] },
+      { "rank": 7, "answer": "Chance" },
+      { "rank": 8, "answer": "Vermont Avenue", "aliases": ["Vermont"] },
+      { "rank": 9, "answer": "Connecticut Avenue", "aliases": ["Connecticut"] },
+      { "rank": 10, "answer": "Jail", "aliases": ["Just Visiting", "In Jail", "Jail / Just Visiting"] }
+    ]
+  }
+]

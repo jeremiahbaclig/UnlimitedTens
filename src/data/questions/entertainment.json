@@ -1,0 +1,149 @@
+[
+  {
+    "id": "entertainment-best-picture-winners",
+    "title": "Recent Best Picture Winners",
+    "category": "Entertainment",
+    "description": "Name the ten most recent Academy Award Best Picture winners from the 2015 to 2024 ceremonies, starting with the latest.",
+    "metric": "Ceremony year, most recent first",
+    "difficulty": "Medium",
+    "source": "Academy of Motion Picture Arts and Sciences: Oscars Legacy database",
+    "answers": [
+      { "rank": 1, "answer": "Oppenheimer" },
+      { "rank": 2, "answer": "Everything Everywhere All at Once", "aliases": ["Everything Everywhere", "EEAAO"] },
+      { "rank": 3, "answer": "CODA" },
+      { "rank": 4, "answer": "Nomadland" },
+      { "rank": 5, "answer": "Parasite" },
+      { "rank": 6, "answer": "Green Book" },
+      { "rank": 7, "answer": "The Shape of Water", "aliases": ["Shape of Water"] },
+      { "rank": 8, "answer": "Moonlight" },
+      { "rank": 9, "answer": "Spotlight" },
+      { "rank": 10, "answer": "Birdman", "aliases": ["Birdman or (The Unexpected Virtue of Ignorance)", "Birdman or The Unexpected Virtue of Ignorance"] }
+    ]
+  },
+  {
+    "id": "entertainment-first-mcu-films",
+    "title": "The First Ten Marvel Cinematic Universe Films",
+    "category": "Entertainment",
+    "description": "Name the first ten films of the Marvel Cinematic Universe, in release order.",
+    "metric": "U.S. theatrical release date, earliest first",
+    "difficulty": "Medium",
+    "source": "Marvel.com / Box Office Mojo",
+    "answers": [
+      { "rank": 1, "answer": "Iron Man", "aliases": ["Iron Man 1"] },
+      { "rank": 2, "answer": "The Incredible Hulk", "aliases": ["Incredible Hulk"] },
+      { "rank": 3, "answer": "Iron Man 2" },
+      { "rank": 4, "answer": "Thor" },
+      { "rank": 5, "answer": "Captain America: The First Avenger", "aliases": ["Captain America", "The First Avenger", "Captain America The First Avenger"] },
+      { "rank": 6, "answer": "The Avengers", "aliases": ["Avengers", "Marvel's The Avengers", "Avengers Assemble"] },
+      { "rank": 7, "answer": "Iron Man 3" },
+      { "rank": 8, "answer": "Thor: The Dark World", "aliases": ["The Dark World", "Thor 2", "Thor The Dark World"] },
+      { "rank": 9, "answer": "Captain America: The Winter Soldier", "aliases": ["The Winter Soldier", "Winter Soldier", "Captain America 2", "Captain America The Winter Soldier"] },
+      { "rank": 10, "answer": "Guardians of the Galaxy", "aliases": ["Guardians"] }
+    ]
+  },
+  {
+    "id": "entertainment-first-pixar-films",
+    "title": "The First Ten Pixar Films",
+    "category": "Entertainment",
+    "description": "Name the first ten feature films released by Pixar, in release order.",
+    "metric": "U.S. theatrical release date, earliest first",
+    "difficulty": "Easy",
+    "source": "Pixar.com / Box Office Mojo",
+    "answers": [
+      { "rank": 1, "answer": "Toy Story", "aliases": ["Toy Story 1"] },
+      { "rank": 2, "answer": "A Bug's Life", "aliases": ["Bugs Life", "A Bugs Life"] },
+      { "rank": 3, "answer": "Toy Story 2" },
+      { "rank": 4, "answer": "Monsters, Inc.", "aliases": ["Monsters Inc", "Monsters Incorporated"] },
+      { "rank": 5, "answer": "Finding Nemo" },
+      { "rank": 6, "answer": "The Incredibles", "aliases": ["Incredibles"] },
+      { "rank": 7, "answer": "Cars" },
+      { "rank": 8, "answer": "Ratatouille" },
+      { "rank": 9, "answer": "WALL-E", "aliases": ["Wall E", "Walle"] },
+      { "rank": 10, "answer": "Up" }
+    ]
+  },
+  {
+    "id": "entertainment-taylor-swift-albums",
+    "title": "Taylor Swift's First Ten Studio Albums",
+    "category": "Entertainment",
+    "description": "Name Taylor Swift's first ten studio albums, in release order.",
+    "metric": "Original release date, earliest first (re-recordings not counted)",
+    "difficulty": "Medium",
+    "source": "Recording Industry Association of America / Taylor Swift official discography",
+    "answers": [
+      { "rank": 1, "answer": "Taylor Swift", "aliases": ["Debut", "Self-titled"] },
+      { "rank": 2, "answer": "Fearless" },
+      { "rank": 3, "answer": "Speak Now" },
+      { "rank": 4, "answer": "Red" },
+      { "rank": 5, "answer": "1989" },
+      { "rank": 6, "answer": "Reputation", "aliases": ["reputation"] },
+      { "rank": 7, "answer": "Lover" },
+      { "rank": 8, "answer": "Folklore", "aliases": ["folklore"] },
+      { "rank": 9, "answer": "Evermore", "aliases": ["evermore"] },
+      { "rank": 10, "answer": "Midnights" }
+    ]
+  },
+  {
+    "id": "entertainment-beatles-uk-albums",
+    "title": "The Beatles' First Ten UK Studio Albums",
+    "category": "Entertainment",
+    "description": "Name the first ten UK studio albums by The Beatles, in release order.",
+    "metric": "UK release date, earliest first",
+    "difficulty": "Hard",
+    "source": "TheBeatles.com discography",
+    "answers": [
+      { "rank": 1, "answer": "Please Please Me" },
+      { "rank": 2, "answer": "With the Beatles", "aliases": ["With The Beatles"] },
+      { "rank": 3, "answer": "A Hard Day's Night", "aliases": ["Hard Days Night"] },
+      { "rank": 4, "answer": "Beatles for Sale" },
+      { "rank": 5, "answer": "Help!", "aliases": ["Help"] },
+      { "rank": 6, "answer": "Rubber Soul" },
+      { "rank": 7, "answer": "Revolver" },
+      { "rank": 8, "answer": "Sgt. Pepper's Lonely Hearts Club Band", "aliases": ["Sgt Pepper", "Sergeant Pepper", "Sgt. Pepper", "Sgt Peppers Lonely Hearts Club Band", "Sergeant Pepper's Lonely Hearts Club Band"] },
+      { "rank": 9, "answer": "The Beatles", "aliases": ["White Album", "The White Album", "Beatles"] },
+      { "rank": 10, "answer": "Yellow Submarine" }
+    ]
+  },
+  {
+    "id": "entertainment-james-bond-films",
+    "title": "The First Ten James Bond Films",
+    "category": "Entertainment",
+    "description": "Name the first ten official Eon Productions James Bond films, in release order.",
+    "metric": "U.K. release date, earliest first",
+    "difficulty": "Medium",
+    "source": "007.com / British Film Institute",
+    "answers": [
+      { "rank": 1, "answer": "Dr. No", "aliases": ["Dr No"] },
+      { "rank": 2, "answer": "From Russia with Love" },
+      { "rank": 3, "answer": "Goldfinger" },
+      { "rank": 4, "answer": "Thunderball" },
+      { "rank": 5, "answer": "You Only Live Twice" },
+      { "rank": 6, "answer": "On Her Majesty's Secret Service", "aliases": ["OHMSS", "On Her Majestys Secret Service"] },
+      { "rank": 7, "answer": "Diamonds Are Forever" },
+      { "rank": 8, "answer": "Live and Let Die" },
+      { "rank": 9, "answer": "The Man with the Golden Gun", "aliases": ["Man with the Golden Gun"] },
+      { "rank": 10, "answer": "The Spy Who Loved Me", "aliases": ["Spy Who Loved Me"] }
+    ]
+  },
+  {
+    "id": "entertainment-original-pokedex",
+    "title": "The First Ten Pokémon in the Pokédex",
+    "category": "Entertainment",
+    "description": "Name the Pokémon numbered #1 to #10 in the National Pokédex.",
+    "metric": "National Pokédex number, lowest first",
+    "difficulty": "Easy",
+    "source": "Pokémon.com Pokédex",
+    "answers": [
+      { "rank": 1, "answer": "Bulbasaur" },
+      { "rank": 2, "answer": "Ivysaur" },
+      { "rank": 3, "answer": "Venusaur" },
+      { "rank": 4, "answer": "Charmander" },
+      { "rank": 5, "answer": "Charmeleon" },
+      { "rank": 6, "answer": "Charizard" },
+      { "rank": 7, "answer": "Squirtle" },
+      { "rank": 8, "answer": "Wartortle" },
+      { "rank": 9, "answer": "Blastoise" },
+      { "rank": 10, "answer": "Caterpie" }
+    ]
+  }
+]

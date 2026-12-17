@@ -1,0 +1,149 @@
+[
+  {
+    "id": "history-first-us-presidents",
+    "title": "The First Ten U.S. Presidents",
+    "category": "History",
+    "description": "Name the first ten presidents of the United States in the order they served.",
+    "metric": "Order of taking office, earliest first",
+    "difficulty": "Medium",
+    "source": "The White House: The Presidents",
+    "answers": [
+      { "rank": 1, "answer": "George Washington", "aliases": ["Washington"] },
+      { "rank": 2, "answer": "John Adams" },
+      { "rank": 3, "answer": "Thomas Jefferson", "aliases": ["Jefferson"] },
+      { "rank": 4, "answer": "James Madison", "aliases": ["Madison"] },
+      { "rank": 5, "answer": "James Monroe", "aliases": ["Monroe"] },
+      { "rank": 6, "answer": "John Quincy Adams", "aliases": ["JQA"] },
+      { "rank": 7, "answer": "Andrew Jackson", "aliases": ["Jackson"] },
+      { "rank": 8, "answer": "Martin Van Buren", "aliases": ["Van Buren"] },
+      { "rank": 9, "answer": "William Henry Harrison", "aliases": ["William Harrison", "Harrison"] },
+      { "rank": 10, "answer": "John Tyler", "aliases": ["Tyler"] }
+    ]
+  },
+  {
+    "id": "history-modern-us-presidents",
+    "title": "U.S. Presidents from Truman to Clinton",
+    "category": "History",
+    "description": "Name the ten U.S. presidents who served from 1945 to 2001, in the order they served.",
+    "metric": "Order of taking office, earliest first",
+    "difficulty": "Easy",
+    "source": "The White House: The Presidents",
+    "answers": [
+      { "rank": 1, "answer": "Harry S. Truman", "aliases": ["Harry Truman", "Truman"] },
+      { "rank": 2, "answer": "Dwight D. Eisenhower", "aliases": ["Dwight Eisenhower", "Eisenhower", "Ike"] },
+      { "rank": 3, "answer": "John F. Kennedy", "aliases": ["John Kennedy", "Kennedy", "JFK"] },
+      { "rank": 4, "answer": "Lyndon B. Johnson", "aliases": ["Lyndon Johnson", "LBJ"] },
+      { "rank": 5, "answer": "Richard Nixon", "aliases": ["Richard M. Nixon", "Nixon"] },
+      { "rank": 6, "answer": "Gerald Ford", "aliases": ["Gerald R. Ford", "Ford"] },
+      { "rank": 7, "answer": "Jimmy Carter", "aliases": ["James Carter", "Carter"] },
+      { "rank": 8, "answer": "Ronald Reagan", "aliases": ["Reagan"] },
+      { "rank": 9, "answer": "George H. W. Bush", "aliases": ["George Bush", "George H Bush", "Bush Sr", "George Bush Sr", "HW Bush", "George H.W. Bush"] },
+      { "rank": 10, "answer": "Bill Clinton", "aliases": ["William Clinton", "William J. Clinton", "Clinton"] }
+    ]
+  },
+  {
+    "id": "history-first-us-states",
+    "title": "The First Ten U.S. States",
+    "category": "History",
+    "description": "Name the first ten states to ratify the Constitution and join the Union.",
+    "metric": "Order of ratification/admission, earliest first",
+    "difficulty": "Hard",
+    "source": "National Archives / Library of Congress",
+    "answers": [
+      { "rank": 1, "answer": "Delaware" },
+      { "rank": 2, "answer": "Pennsylvania" },
+      { "rank": 3, "answer": "New Jersey" },
+      { "rank": 4, "answer": "Georgia" },
+      { "rank": 5, "answer": "Connecticut" },
+      { "rank": 6, "answer": "Massachusetts" },
+      { "rank": 7, "answer": "Maryland" },
+      { "rank": 8, "answer": "South Carolina" },
+      { "rank": 9, "answer": "New Hampshire" },
+      { "rank": 10, "answer": "Virginia" }
+    ]
+  },
+  {
+    "id": "history-last-us-states",
+    "title": "The Last Ten U.S. States Admitted",
+    "category": "History",
+    "description": "Name the ten most recently admitted U.S. states, starting with the newest.",
+    "metric": "Date of admission to the Union, most recent first",
+    "difficulty": "Hard",
+    "source": "National Archives / Library of Congress",
+    "answers": [
+      { "rank": 1, "answer": "Hawaii" },
+      { "rank": 2, "answer": "Alaska" },
+      { "rank": 3, "answer": "Arizona" },
+      { "rank": 4, "answer": "New Mexico" },
+      { "rank": 5, "answer": "Oklahoma" },
+      { "rank": 6, "answer": "Utah" },
+      { "rank": 7, "answer": "Wyoming" },
+      { "rank": 8, "answer": "Idaho" },
+      { "rank": 9, "answer": "Washington" },
+      { "rank": 10, "answer": "Montana" }
+    ]
+  },
+  {
+    "id": "history-crewed-apollo-missions",
+    "title": "Crewed Apollo Missions",
+    "category": "History",
+    "description": "Name the ten crewed Apollo missions from Apollo 7 through Apollo 16, in launch order.",
+    "metric": "Launch date, earliest first",
+    "difficulty": "Medium",
+    "source": "NASA: Apollo Program",
+    "answers": [
+      { "rank": 1, "answer": "Apollo 7", "aliases": ["7"] },
+      { "rank": 2, "answer": "Apollo 8", "aliases": ["8"] },
+      { "rank": 3, "answer": "Apollo 9", "aliases": ["9"] },
+      { "rank": 4, "answer": "Apollo 10", "aliases": ["10"] },
+      { "rank": 5, "answer": "Apollo 11", "aliases": ["11"] },
+      { "rank": 6, "answer": "Apollo 12", "aliases": ["12"] },
+      { "rank": 7, "answer": "Apollo 13", "aliases": ["13"] },
+      { "rank": 8, "answer": "Apollo 14", "aliases": ["14"] },
+      { "rank": 9, "answer": "Apollo 15", "aliases": ["15"] },
+      { "rank": 10, "answer": "Apollo 16", "aliases": ["16"] }
+    ]
+  },
+  {
+    "id": "history-first-roman-emperors",
+    "title": "The First Ten Roman Emperors",
+    "category": "History",
+    "description": "Name the first ten emperors of Rome, in the order they reigned.",
+    "metric": "Start of reign, earliest first",
+    "difficulty": "Hard",
+    "source": "Encyclopaedia Britannica: Roman emperors",
+    "answers": [
+      { "rank": 1, "answer": "Augustus", "aliases": ["Caesar Augustus", "Octavian", "Octavius"] },
+      { "rank": 2, "answer": "Tiberius" },
+      { "rank": 3, "answer": "Caligula", "aliases": ["Gaius", "Gaius Caesar"] },
+      { "rank": 4, "answer": "Claudius" },
+      { "rank": 5, "answer": "Nero" },
+      { "rank": 6, "answer": "Galba" },
+      { "rank": 7, "answer": "Otho" },
+      { "rank": 8, "answer": "Vitellius" },
+      { "rank": 9, "answer": "Vespasian" },
+      { "rank": 10, "answer": "Titus" }
+    ]
+  },
+  {
+    "id": "history-first-post-conquest-english-monarchs",
+    "title": "The First Ten Monarchs After the Norman Conquest",
+    "category": "History",
+    "description": "Name the first ten English monarchs after 1066, in the order they reigned. Include the regnal number.",
+    "metric": "Start of reign, earliest first",
+    "difficulty": "Hard",
+    "source": "Royal.uk: The Royal Family History",
+    "answers": [
+      { "rank": 1, "answer": "William I", "aliases": ["William the Conqueror", "William 1"] },
+      { "rank": 2, "answer": "William II", "aliases": ["William Rufus", "William 2"] },
+      { "rank": 3, "answer": "Henry I", "aliases": ["Henry 1"] },
+      { "rank": 4, "answer": "Stephen" },
+      { "rank": 5, "answer": "Henry II", "aliases": ["Henry 2"] },
+      { "rank": 6, "answer": "Richard I", "aliases": ["Richard the Lionheart", "Richard Lionheart", "Richard 1"] },
+      { "rank": 7, "answer": "John", "aliases": ["King John"] },
+      { "rank": 8, "answer": "Henry III", "aliases": ["Henry 3"] },
+      { "rank": 9, "answer": "Edward I", "aliases": ["Edward Longshanks", "Edward 1"] },
+      { "rank": 10, "answer": "Edward II", "aliases": ["Edward 2"] }
+    ]
+  }
+]

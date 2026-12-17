@@ -1,0 +1,254 @@
+[
+  {
+    "id": "geography-largest-countries",
+    "title": "Largest Countries by Total Area",
+    "category": "Geography",
+    "description": "Name the ten largest countries in the world by total area.",
+    "metric": "Total area (land plus inland water) in square kilometers",
+    "difficulty": "Easy",
+    "source": "CIA World Factbook / United Nations Statistics Division",
+    "answers": [
+      { "rank": 1, "answer": "Russia", "aliases": ["Russian Federation"] },
+      { "rank": 2, "answer": "Canada" },
+      { "rank": 3, "answer": "United States", "aliases": ["USA", "US", "United States of America", "America"] },
+      { "rank": 4, "answer": "China", "aliases": ["PRC", "People's Republic of China"] },
+      { "rank": 5, "answer": "Brazil" },
+      { "rank": 6, "answer": "Australia" },
+      { "rank": 7, "answer": "India" },
+      { "rank": 8, "answer": "Argentina" },
+      { "rank": 9, "answer": "Kazakhstan" },
+      { "rank": 10, "answer": "Algeria" }
+    ]
+  },
+  {
+    "id": "geography-smallest-countries",
+    "title": "Smallest Countries by Area",
+    "category": "Geography",
+    "description": "Name the ten smallest sovereign countries in the world by area, starting with the smallest.",
+    "metric": "Total area in square kilometers, smallest first",
+    "difficulty": "Hard",
+    "source": "CIA World Factbook",
+    "answers": [
+      { "rank": 1, "answer": "Vatican City", "aliases": ["Vatican", "Holy See"] },
+      { "rank": 2, "answer": "Monaco" },
+      { "rank": 3, "answer": "Nauru" },
+      { "rank": 4, "answer": "Tuvalu" },
+      { "rank": 5, "answer": "San Marino" },
+      { "rank": 6, "answer": "Liechtenstein" },
+      { "rank": 7, "answer": "Marshall Islands" },
+      { "rank": 8, "answer": "Saint Kitts and Nevis", "aliases": ["St Kitts and Nevis", "St. Kitts and Nevis", "St Kitts"] },
+      { "rank": 9, "answer": "Maldives" },
+      { "rank": 10, "answer": "Malta" }
+    ]
+  },
+  {
+    "id": "geography-us-states-by-area",
+    "title": "Largest U.S. States by Area",
+    "category": "Geography",
+    "description": "Name the ten largest U.S. states by total area.",
+    "metric": "Total area (land plus water) in square miles",
+    "difficulty": "Medium",
+    "source": "U.S. Census Bureau",
+    "answers": [
+      { "rank": 1, "answer": "Alaska" },
+      { "rank": 2, "answer": "Texas" },
+      { "rank": 3, "answer": "California" },
+      { "rank": 4, "answer": "Montana" },
+      { "rank": 5, "answer": "New Mexico" },
+      { "rank": 6, "answer": "Arizona" },
+      { "rank": 7, "answer": "Nevada" },
+      { "rank": 8, "answer": "Colorado" },
+      { "rank": 9, "answer": "Oregon" },
+      { "rank": 10, "answer": "Wyoming" }
+    ]
+  },
+  {
+    "id": "geography-us-states-by-population",
+    "title": "Most Populous U.S. States",
+    "category": "Geography",
+    "description": "Name the ten most populous U.S. states.",
+    "metric": "Resident population in the 2020 U.S. Census",
+    "difficulty": "Easy",
+    "source": "U.S. Census Bureau, 2020 Census",
+    "answers": [
+      { "rank": 1, "answer": "California" },
+      { "rank": 2, "answer": "Texas" },
+      { "rank": 3, "answer": "Florida" },
+      { "rank": 4, "answer": "New York" },
+      { "rank": 5, "answer": "Pennsylvania" },
+      { "rank": 6, "answer": "Illinois" },
+      { "rank": 7, "answer": "Ohio" },
+      { "rank": 8, "answer": "Georgia" },
+      { "rank": 9, "answer": "North Carolina" },
+      { "rank": 10, "answer": "Michigan" }
+    ]
+  },
+  {
+    "id": "geography-largest-islands",
+    "title": "Largest Islands in the World",
+    "category": "Geography",
+    "description": "Name the ten largest islands in the world. Continents do not count.",
+    "metric": "Island area in square kilometers",
+    "difficulty": "Medium",
+    "source": "Encyclopaedia Britannica / Wikipedia: List of islands by area",
+    "answers": [
+      { "rank": 1, "answer": "Greenland" },
+      { "rank": 2, "answer": "New Guinea" },
+      { "rank": 3, "answer": "Borneo" },
+      { "rank": 4, "answer": "Madagascar" },
+      { "rank": 5, "answer": "Baffin Island", "aliases": ["Baffin"] },
+      { "rank": 6, "answer": "Sumatra" },
+      { "rank": 7, "answer": "Honshu", "aliases": ["Honshū"] },
+      { "rank": 8, "answer": "Victoria Island" },
+      { "rank": 9, "answer": "Great Britain", "aliases": ["Britain"] },
+      { "rank": 10, "answer": "Ellesmere Island", "aliases": ["Ellesmere"] }
+    ]
+  },
+  {
+    "id": "geography-highest-mountains",
+    "title": "Highest Mountains on Earth",
+    "category": "Geography",
+    "description": "Name the ten highest mountains in the world above sea level.",
+    "metric": "Elevation above sea level in meters",
+    "difficulty": "Medium",
+    "source": "Wikipedia: List of highest mountains on Earth",
+    "answers": [
+      { "rank": 1, "answer": "Mount Everest", "aliases": ["Everest", "Sagarmatha", "Chomolungma"] },
+      { "rank": 2, "answer": "K2", "aliases": ["Mount Godwin-Austen", "Godwin-Austen", "Chogori"] },
+      { "rank": 3, "answer": "Kangchenjunga", "aliases": ["Kanchenjunga", "Kangchenjunga Main"] },
+      { "rank": 4, "answer": "Lhotse" },
+      { "rank": 5, "answer": "Makalu" },
+      { "rank": 6, "answer": "Cho Oyu" },
+      { "rank": 7, "answer": "Dhaulagiri", "aliases": ["Dhaulagiri I"] },
+      { "rank": 8, "answer": "Manaslu" },
+      { "rank": 9, "answer": "Nanga Parbat" },
+      { "rank": 10, "answer": "Annapurna", "aliases": ["Annapurna I"] }
+    ]
+  },
+  {
+    "id": "geography-largest-lakes",
+    "title": "Largest Lakes by Surface Area",
+    "category": "Geography",
+    "description": "Name the ten largest lakes in the world by surface area. The Caspian Sea counts as a lake.",
+    "metric": "Surface area in square kilometers",
+    "difficulty": "Hard",
+    "source": "Wikipedia: List of largest lakes of the world",
+    "answers": [
+      { "rank": 1, "answer": "Caspian Sea", "aliases": ["Caspian"] },
+      { "rank": 2, "answer": "Lake Superior", "aliases": ["Superior"] },
+      { "rank": 3, "answer": "Lake Victoria", "aliases": ["Victoria"] },
+      { "rank": 4, "answer": "Lake Huron", "aliases": ["Huron"] },
+      { "rank": 5, "answer": "Lake Michigan", "aliases": ["Michigan"] },
+      { "rank": 6, "answer": "Lake Tanganyika", "aliases": ["Tanganyika"] },
+      { "rank": 7, "answer": "Lake Baikal", "aliases": ["Baikal"] },
+      { "rank": 8, "answer": "Great Bear Lake", "aliases": ["Great Bear"] },
+      { "rank": 9, "answer": "Lake Malawi", "aliases": ["Malawi", "Lake Nyasa", "Nyasa"] },
+      { "rank": 10, "answer": "Great Slave Lake", "aliases": ["Great Slave"] }
+    ]
+  },
+  {
+    "id": "geography-largest-us-cities",
+    "title": "Largest U.S. Cities by Population",
+    "category": "Geography",
+    "description": "Name the ten most populous cities in the United States.",
+    "metric": "City population in the 2020 U.S. Census",
+    "difficulty": "Medium",
+    "source": "U.S. Census Bureau, 2020 Census",
+    "answers": [
+      { "rank": 1, "answer": "New York City", "aliases": ["New York", "NYC"] },
+      { "rank": 2, "answer": "Los Angeles", "aliases": ["LA"] },
+      { "rank": 3, "answer": "Chicago" },
+      { "rank": 4, "answer": "Houston" },
+      { "rank": 5, "answer": "Phoenix" },
+      { "rank": 6, "answer": "Philadelphia", "aliases": ["Philly"] },
+      { "rank": 7, "answer": "San Antonio" },
+      { "rank": 8, "answer": "San Diego" },
+      { "rank": 9, "answer": "Dallas" },
+      { "rank": 10, "answer": "San Jose" }
+    ]
+  },
+  {
+    "id": "geography-largest-national-parks",
+    "title": "Largest U.S. National Parks",
+    "category": "Geography",
+    "description": "Name the ten largest national parks in the United States by area. Seven of them are in Alaska.",
+    "metric": "Park area in acres",
+    "difficulty": "Hard",
+    "source": "U.S. National Park Service",
+    "answers": [
+      { "rank": 1, "answer": "Wrangell-St. Elias", "aliases": ["Wrangell St Elias", "Wrangell"] },
+      { "rank": 2, "answer": "Gates of the Arctic" },
+      { "rank": 3, "answer": "Denali" },
+      { "rank": 4, "answer": "Katmai" },
+      { "rank": 5, "answer": "Death Valley" },
+      { "rank": 6, "answer": "Glacier Bay" },
+      { "rank": 7, "answer": "Lake Clark" },
+      { "rank": 8, "answer": "Yellowstone" },
+      { "rank": 9, "answer": "Kobuk Valley" },
+      { "rank": 10, "answer": "Everglades" }
+    ]
+  },
+  {
+    "id": "geography-largest-canadian-cities",
+    "title": "Largest Canadian Cities by Population",
+    "category": "Geography",
+    "description": "Name the ten most populous cities in Canada.",
+    "metric": "City population in the 2021 Canadian census",
+    "difficulty": "Medium",
+    "source": "Statistics Canada, 2021 Census",
+    "answers": [
+      { "rank": 1, "answer": "Toronto" },
+      { "rank": 2, "answer": "Montreal", "aliases": ["Montréal"] },
+      { "rank": 3, "answer": "Calgary" },
+      { "rank": 4, "answer": "Ottawa" },
+      { "rank": 5, "answer": "Edmonton" },
+      { "rank": 6, "answer": "Winnipeg" },
+      { "rank": 7, "answer": "Mississauga" },
+      { "rank": 8, "answer": "Vancouver" },
+      { "rank": 9, "answer": "Brampton" },
+      { "rank": 10, "answer": "Hamilton" }
+    ]
+  },
+  {
+    "id": "geography-south-american-countries-by-area",
+    "title": "Largest South American Countries",
+    "category": "Geography",
+    "description": "Name the ten largest countries in South America by area.",
+    "metric": "Total area in square kilometers",
+    "difficulty": "Medium",
+    "source": "CIA World Factbook",
+    "answers": [
+      { "rank": 1, "answer": "Brazil" },
+      { "rank": 2, "answer": "Argentina" },
+      { "rank": 3, "answer": "Peru" },
+      { "rank": 4, "answer": "Colombia" },
+      { "rank": 5, "answer": "Bolivia" },
+      { "rank": 6, "answer": "Venezuela" },
+      { "rank": 7, "answer": "Chile" },
+      { "rank": 8, "answer": "Paraguay" },
+      { "rank": 9, "answer": "Ecuador" },
+      { "rank": 10, "answer": "Guyana" }
+    ]
+  },
+  {
+    "id": "geography-largest-african-countries",
+    "title": "Largest African Countries by Area",
+    "category": "Geography",
+    "description": "Name the ten largest countries in Africa by area.",
+    "metric": "Total area in square kilometers",
+    "difficulty": "Medium",
+    "source": "CIA World Factbook",
+    "answers": [
+      { "rank": 1, "answer": "Algeria" },
+      { "rank": 2, "answer": "Democratic Republic of the Congo", "aliases": ["DR Congo", "DRC", "Congo-Kinshasa", "Congo Kinshasa", "Democratic Republic of Congo"] },
+      { "rank": 3, "answer": "Sudan" },
+      { "rank": 4, "answer": "Libya" },
+      { "rank": 5, "answer": "Chad" },
+      { "rank": 6, "answer": "Niger" },
+      { "rank": 7, "answer": "Angola" },
+      { "rank": 8, "answer": "Mali" },
+      { "rank": 9, "answer": "South Africa" },
+      { "rank": 10, "answer": "Ethiopia" }
+    ]
+  }
+]

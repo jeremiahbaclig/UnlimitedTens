@@ -1,0 +1,107 @@
+[
+  {
+    "id": "technology-windows-versions",
+    "title": "Windows Versions Since 1995",
+    "category": "Technology",
+    "description": "Name the ten consumer versions of Microsoft Windows from Windows 95 to Windows 11, in release order.",
+    "metric": "General availability date, earliest first",
+    "difficulty": "Medium",
+    "source": "Microsoft Windows lifecycle documentation",
+    "answers": [
+      { "rank": 1, "answer": "Windows 95", "aliases": ["95"] },
+      { "rank": 2, "answer": "Windows 98", "aliases": ["98"] },
+      { "rank": 3, "answer": "Windows 2000", "aliases": ["2000", "Windows 2K"] },
+      { "rank": 4, "answer": "Windows Me", "aliases": ["Windows ME", "Windows Millennium", "Windows Millennium Edition", "Me", "ME"] },
+      { "rank": 5, "answer": "Windows XP", "aliases": ["XP"] },
+      { "rank": 6, "answer": "Windows Vista", "aliases": ["Vista"] },
+      { "rank": 7, "answer": "Windows 7", "aliases": ["7"] },
+      { "rank": 8, "answer": "Windows 8", "aliases": ["8", "Windows 8.1"] },
+      { "rank": 9, "answer": "Windows 10", "aliases": ["10"] },
+      { "rank": 10, "answer": "Windows 11", "aliases": ["11"] }
+    ]
+  },
+  {
+    "id": "technology-android-desserts",
+    "title": "Android's Dessert-Named Versions",
+    "category": "Technology",
+    "description": "Name the first ten Android versions that used dessert code names, in release order.",
+    "metric": "Public release date, earliest first (Android 1.5 through 5.0)",
+    "difficulty": "Medium",
+    "source": "Android Developers: Platform codenames",
+    "answers": [
+      { "rank": 1, "answer": "Cupcake" },
+      { "rank": 2, "answer": "Donut" },
+      { "rank": 3, "answer": "Eclair", "aliases": ["Éclair"] },
+      { "rank": 4, "answer": "Froyo", "aliases": ["Frozen Yogurt"] },
+      { "rank": 5, "answer": "Gingerbread" },
+      { "rank": 6, "answer": "Honeycomb" },
+      { "rank": 7, "answer": "Ice Cream Sandwich", "aliases": ["ICS"] },
+      { "rank": 8, "answer": "Jelly Bean" },
+      { "rank": 9, "answer": "KitKat", "aliases": ["Kit Kat"] },
+      { "rank": 10, "answer": "Lollipop" }
+    ]
+  },
+  {
+    "id": "technology-macos-big-cats",
+    "title": "The First Ten Mac OS X Releases",
+    "category": "Technology",
+    "description": "Name the first ten releases of Mac OS X by their code names, in release order.",
+    "metric": "Release date, earliest first (10.0 through 10.9)",
+    "difficulty": "Hard",
+    "source": "Apple Newsroom / Apple Support: macOS version history",
+    "answers": [
+      { "rank": 1, "answer": "Cheetah", "aliases": ["Mac OS X Cheetah", "10.0"] },
+      { "rank": 2, "answer": "Puma", "aliases": ["10.1"] },
+      { "rank": 3, "answer": "Jaguar", "aliases": ["10.2"] },
+      { "rank": 4, "answer": "Panther", "aliases": ["10.3"] },
+      { "rank": 5, "answer": "Tiger", "aliases": ["10.4"] },
+      { "rank": 6, "answer": "Leopard", "aliases": ["10.5"] },
+      { "rank": 7, "answer": "Snow Leopard", "aliases": ["10.6"] },
+      { "rank": 8, "answer": "Lion", "aliases": ["10.7"] },
+      { "rank": 9, "answer": "Mountain Lion", "aliases": ["10.8"] },
+      { "rank": 10, "answer": "Mavericks", "aliases": ["10.9"] }
+    ]
+  },
+  {
+    "id": "technology-qwerty-top-row",
+    "title": "The QWERTY Top Row",
+    "category": "Technology",
+    "description": "Name the ten letters on the top letter row of a standard QWERTY keyboard, from left to right.",
+    "metric": "Position on the keyboard, left to right",
+    "difficulty": "Easy",
+    "source": "ISO/IEC 9995 keyboard layout standard",
+    "answers": [
+      { "rank": 1, "answer": "Q" },
+      { "rank": 2, "answer": "W" },
+      { "rank": 3, "answer": "E" },
+      { "rank": 4, "answer": "R" },
+      { "rank": 5, "answer": "T" },
+      { "rank": 6, "answer": "Y" },
+      { "rank": 7, "answer": "U" },
+      { "rank": 8, "answer": "I" },
+      { "rank": 9, "answer": "O" },
+      { "rank": 10, "answer": "P" }
+    ]
+  },
+  {
+    "id": "technology-powers-of-two",
+    "title": "The First Ten Powers of Two",
+    "category": "Technology",
+    "description": "Name the first ten powers of two, starting from 2 to the power of 0.",
+    "metric": "Value, smallest first",
+    "difficulty": "Easy",
+    "source": "Standard mathematics / computer-science reference",
+    "answers": [
+      { "rank": 1, "answer": "1" },
+      { "rank": 2, "answer": "2" },
+      { "rank": 3, "answer": "4" },
+      { "rank": 4, "answer": "8" },
+      { "rank": 5, "answer": "16" },
+      { "rank": 6, "answer": "32" },
+      { "rank": 7, "answer": "64" },
+      { "rank": 8, "answer": "128" },
+      { "rank": 9, "answer": "256" },
+      { "rank": 10, "answer": "512" }
+    ]
+  }
+]

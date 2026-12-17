@@ -1,0 +1,107 @@
+[
+  {
+    "id": "sports-mlb-career-home-runs",
+    "title": "MLB Career Home Run Leaders",
+    "category": "Sports",
+    "description": "Name the ten players with the most career home runs in Major League Baseball history.",
+    "metric": "Career regular-season home runs",
+    "difficulty": "Medium",
+    "source": "Baseball-Reference / MLB.com (through the 2024 season)",
+    "answers": [
+      { "rank": 1, "answer": "Barry Bonds", "aliases": ["Bonds"] },
+      { "rank": 2, "answer": "Hank Aaron", "aliases": ["Henry Aaron", "Aaron"] },
+      { "rank": 3, "answer": "Babe Ruth", "aliases": ["George Herman Ruth", "Ruth"] },
+      { "rank": 4, "answer": "Albert Pujols", "aliases": ["Pujols"] },
+      { "rank": 5, "answer": "Alex Rodriguez", "aliases": ["A-Rod", "Arod", "Rodriguez"] },
+      { "rank": 6, "answer": "Willie Mays", "aliases": ["Mays"] },
+      { "rank": 7, "answer": "Ken Griffey Jr.", "aliases": ["Ken Griffey", "Ken Griffey Jr", "Griffey Jr", "Griffey"] },
+      { "rank": 8, "answer": "Jim Thome", "aliases": ["Thome"] },
+      { "rank": 9, "answer": "Sammy Sosa", "aliases": ["Sosa"] },
+      { "rank": 10, "answer": "Frank Robinson", "aliases": ["Robinson"] }
+    ]
+  },
+  {
+    "id": "sports-summer-olympic-hosts",
+    "title": "Recent Summer Olympic Host Cities",
+    "category": "Sports",
+    "description": "Name the host cities of the ten most recent Summer Olympics from 1988 to 2024, starting with the latest.",
+    "metric": "Year of the Games, most recent first",
+    "difficulty": "Medium",
+    "source": "Olympics.com: Past Olympic Games",
+    "answers": [
+      { "rank": 1, "answer": "Paris", "aliases": ["Paris 2024"] },
+      { "rank": 2, "answer": "Tokyo", "aliases": ["Tokyo 2020"] },
+      { "rank": 3, "answer": "Rio de Janeiro", "aliases": ["Rio", "Rio 2016"] },
+      { "rank": 4, "answer": "London", "aliases": ["London 2012"] },
+      { "rank": 5, "answer": "Beijing", "aliases": ["Peking", "Beijing 2008"] },
+      { "rank": 6, "answer": "Athens", "aliases": ["Athens 2004"] },
+      { "rank": 7, "answer": "Sydney", "aliases": ["Sydney 2000"] },
+      { "rank": 8, "answer": "Atlanta", "aliases": ["Atlanta 1996"] },
+      { "rank": 9, "answer": "Barcelona", "aliases": ["Barcelona 1992"] },
+      { "rank": 10, "answer": "Seoul", "aliases": ["Seoul 1988"] }
+    ]
+  },
+  {
+    "id": "sports-winter-olympic-hosts",
+    "title": "Recent Winter Olympic Host Cities",
+    "category": "Sports",
+    "description": "Name the host cities of the ten most recent Winter Olympics from 1992 to 2026, starting with the latest.",
+    "metric": "Year of the Games, most recent first",
+    "difficulty": "Hard",
+    "source": "Olympics.com: Past Olympic Games",
+    "answers": [
+      { "rank": 1, "answer": "Milan Cortina", "aliases": ["Milano Cortina", "Milan", "Milano", "Cortina", "Cortina d'Ampezzo"] },
+      { "rank": 2, "answer": "Beijing", "aliases": ["Peking"] },
+      { "rank": 3, "answer": "Pyeongchang", "aliases": ["PyeongChang"] },
+      { "rank": 4, "answer": "Sochi" },
+      { "rank": 5, "answer": "Vancouver" },
+      { "rank": 6, "answer": "Turin", "aliases": ["Torino"] },
+      { "rank": 7, "answer": "Salt Lake City" },
+      { "rank": 8, "answer": "Nagano" },
+      { "rank": 9, "answer": "Lillehammer" },
+      { "rank": 10, "answer": "Albertville" }
+    ]
+  },
+  {
+    "id": "sports-world-cup-hosts",
+    "title": "FIFA World Cup Hosts, 1986–2022",
+    "category": "Sports",
+    "description": "Name the host countries of the ten men's FIFA World Cups from 1986 to 2022, starting with the most recent.",
+    "metric": "Year of the tournament, most recent first",
+    "difficulty": "Medium",
+    "source": "FIFA.com: World Cup history",
+    "answers": [
+      { "rank": 1, "answer": "Qatar" },
+      { "rank": 2, "answer": "Russia" },
+      { "rank": 3, "answer": "Brazil" },
+      { "rank": 4, "answer": "South Africa" },
+      { "rank": 5, "answer": "Germany", "aliases": ["West Germany"] },
+      { "rank": 6, "answer": "South Korea and Japan", "aliases": ["South Korea", "Japan", "Korea", "Japan and South Korea", "Korea and Japan", "Japan/South Korea", "South Korea/Japan"] },
+      { "rank": 7, "answer": "France" },
+      { "rank": 8, "answer": "United States", "aliases": ["USA", "US", "United States of America"] },
+      { "rank": 9, "answer": "Italy" },
+      { "rank": 10, "answer": "Mexico" }
+    ]
+  },
+  {
+    "id": "sports-chess-world-champions",
+    "title": "The First Ten World Chess Champions",
+    "category": "Sports",
+    "description": "Name the first ten official World Chess Champions, in order. Last names are fine.",
+    "metric": "Order in which each first won the official title, earliest first",
+    "difficulty": "Hard",
+    "source": "FIDE / Encyclopaedia Britannica",
+    "answers": [
+      { "rank": 1, "answer": "Wilhelm Steinitz", "aliases": ["Steinitz"] },
+      { "rank": 2, "answer": "Emanuel Lasker", "aliases": ["Lasker"] },
+      { "rank": 3, "answer": "José Raúl Capablanca", "aliases": ["Jose Raul Capablanca", "Capablanca"] },
+      { "rank": 4, "answer": "Alexander Alekhine", "aliases": ["Alekhine"] },
+      { "rank": 5, "answer": "Max Euwe", "aliases": ["Euwe"] },
+      { "rank": 6, "answer": "Mikhail Botvinnik", "aliases": ["Botvinnik"] },
+      { "rank": 7, "answer": "Vasily Smyslov", "aliases": ["Smyslov"] },
+      { "rank": 8, "answer": "Mikhail Tal", "aliases": ["Tal"] },
+      { "rank": 9, "answer": "Tigran Petrosian", "aliases": ["Petrosian"] },
+      { "rank": 10, "answer": "Boris Spassky", "aliases": ["Spassky"] }
+    ]
+  }
+]

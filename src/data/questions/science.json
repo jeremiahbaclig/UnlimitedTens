@@ -1,0 +1,149 @@
+[
+  {
+    "id": "science-largest-moons",
+    "title": "Largest Moons in the Solar System",
+    "category": "Science",
+    "description": "Name the ten largest natural satellites in the Solar System.",
+    "metric": "Mean diameter in kilometers",
+    "difficulty": "Hard",
+    "source": "NASA Solar System Exploration: Moons",
+    "answers": [
+      { "rank": 1, "answer": "Ganymede" },
+      { "rank": 2, "answer": "Titan" },
+      { "rank": 3, "answer": "Callisto" },
+      { "rank": 4, "answer": "Io" },
+      { "rank": 5, "answer": "Moon", "aliases": ["The Moon", "Luna", "Earth's Moon"] },
+      { "rank": 6, "answer": "Europa" },
+      { "rank": 7, "answer": "Triton" },
+      { "rank": 8, "answer": "Titania" },
+      { "rank": 9, "answer": "Rhea" },
+      { "rank": 10, "answer": "Oberon" }
+    ]
+  },
+  {
+    "id": "science-largest-solar-system-bodies",
+    "title": "Largest Bodies in the Solar System",
+    "category": "Science",
+    "description": "Name the ten largest bodies in the Solar System, counting the Sun, planets and moons.",
+    "metric": "Mean diameter in kilometers",
+    "difficulty": "Medium",
+    "source": "NASA Solar System Exploration",
+    "answers": [
+      { "rank": 1, "answer": "Sun", "aliases": ["The Sun", "Sol"] },
+      { "rank": 2, "answer": "Jupiter" },
+      { "rank": 3, "answer": "Saturn" },
+      { "rank": 4, "answer": "Uranus" },
+      { "rank": 5, "answer": "Neptune" },
+      { "rank": 6, "answer": "Earth" },
+      { "rank": 7, "answer": "Venus" },
+      { "rank": 8, "answer": "Mars" },
+      { "rank": 9, "answer": "Ganymede" },
+      { "rank": 10, "answer": "Titan" }
+    ]
+  },
+  {
+    "id": "science-first-ten-elements",
+    "title": "The First Ten Chemical Elements",
+    "category": "Science",
+    "description": "Name the elements with atomic numbers 1 through 10.",
+    "metric": "Atomic number, lowest first",
+    "difficulty": "Easy",
+    "source": "IUPAC Periodic Table of the Elements",
+    "answers": [
+      { "rank": 1, "answer": "Hydrogen" },
+      { "rank": 2, "answer": "Helium" },
+      { "rank": 3, "answer": "Lithium" },
+      { "rank": 4, "answer": "Beryllium" },
+      { "rank": 5, "answer": "Boron" },
+      { "rank": 6, "answer": "Carbon" },
+      { "rank": 7, "answer": "Nitrogen" },
+      { "rank": 8, "answer": "Oxygen" },
+      { "rank": 9, "answer": "Fluorine" },
+      { "rank": 10, "answer": "Neon" }
+    ]
+  },
+  {
+    "id": "science-elements-11-to-20",
+    "title": "Elements 11 Through 20",
+    "category": "Science",
+    "description": "Name the elements with atomic numbers 11 through 20.",
+    "metric": "Atomic number, lowest first",
+    "difficulty": "Medium",
+    "source": "IUPAC Periodic Table of the Elements",
+    "answers": [
+      { "rank": 1, "answer": "Sodium" },
+      { "rank": 2, "answer": "Magnesium" },
+      { "rank": 3, "answer": "Aluminum", "aliases": ["Aluminium"] },
+      { "rank": 4, "answer": "Silicon" },
+      { "rank": 5, "answer": "Phosphorus" },
+      { "rank": 6, "answer": "Sulfur", "aliases": ["Sulphur"] },
+      { "rank": 7, "answer": "Chlorine" },
+      { "rank": 8, "answer": "Argon" },
+      { "rank": 9, "answer": "Potassium" },
+      { "rank": 10, "answer": "Calcium" }
+    ]
+  },
+  {
+    "id": "science-crust-elements",
+    "title": "Most Abundant Elements in Earth's Crust",
+    "category": "Science",
+    "description": "Name the ten most abundant chemical elements in Earth's crust.",
+    "metric": "Percentage of the crust's mass",
+    "difficulty": "Hard",
+    "source": "CRC Handbook of Chemistry and Physics",
+    "answers": [
+      { "rank": 1, "answer": "Oxygen" },
+      { "rank": 2, "answer": "Silicon" },
+      { "rank": 3, "answer": "Aluminum", "aliases": ["Aluminium"] },
+      { "rank": 4, "answer": "Iron" },
+      { "rank": 5, "answer": "Calcium" },
+      { "rank": 6, "answer": "Sodium" },
+      { "rank": 7, "answer": "Magnesium" },
+      { "rank": 8, "answer": "Potassium" },
+      { "rank": 9, "answer": "Titanium" },
+      { "rank": 10, "answer": "Hydrogen" }
+    ]
+  },
+  {
+    "id": "science-mohs-scale",
+    "title": "The Mohs Hardness Scale",
+    "category": "Science",
+    "description": "Name the ten reference minerals of the Mohs scale, starting with the hardest.",
+    "metric": "Mohs hardness, hardest first (10 down to 1)",
+    "difficulty": "Medium",
+    "source": "U.S. Geological Survey / Encyclopaedia Britannica",
+    "answers": [
+      { "rank": 1, "answer": "Diamond" },
+      { "rank": 2, "answer": "Corundum", "aliases": ["Sapphire", "Ruby"] },
+      { "rank": 3, "answer": "Topaz" },
+      { "rank": 4, "answer": "Quartz" },
+      { "rank": 5, "answer": "Orthoclase", "aliases": ["Feldspar", "Orthoclase Feldspar"] },
+      { "rank": 6, "answer": "Apatite" },
+      { "rank": 7, "answer": "Fluorite", "aliases": ["Fluorspar"] },
+      { "rank": 8, "answer": "Calcite" },
+      { "rank": 9, "answer": "Gypsum" },
+      { "rank": 10, "answer": "Talc" }
+    ]
+  },
+  {
+    "id": "science-geologic-periods",
+    "title": "Geologic Periods of the Phanerozoic",
+    "category": "Science",
+    "description": "Name the ten most recent geologic periods, starting with the present one.",
+    "metric": "Time period, most recent first",
+    "difficulty": "Hard",
+    "source": "International Commission on Stratigraphy: Chronostratigraphic Chart",
+    "answers": [
+      { "rank": 1, "answer": "Quaternary" },
+      { "rank": 2, "answer": "Neogene" },
+      { "rank": 3, "answer": "Paleogene", "aliases": ["Palaeogene"] },
+      { "rank": 4, "answer": "Cretaceous" },
+      { "rank": 5, "answer": "Jurassic" },
+      { "rank": 6, "answer": "Triassic" },
+      { "rank": 7, "answer": "Permian" },
+      { "rank": 8, "answer": "Carboniferous" },
+      { "rank": 9, "answer": "Devonian" },
+      { "rank": 10, "answer": "Silurian" }
+    ]
+  }
+]

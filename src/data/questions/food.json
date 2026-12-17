@@ -1,0 +1,23 @@
+[
+  {
+    "id": "food-wine-bottle-sizes",
+    "title": "Wine Bottle Sizes",
+    "category": "Food & Drink",
+    "description": "Name the ten wine and Champagne bottle formats from the smallest up to the Nebuchadnezzar.",
+    "metric": "Bottle volume, smallest first",
+    "difficulty": "Hard",
+    "source": "Wine Spectator / Champagne Bureau: bottle sizes",
+    "answers": [
+      { "rank": 1, "answer": "Piccolo", "aliases": ["Split", "Quarter Bottle", "Quarter"] },
+      { "rank": 2, "answer": "Demi", "aliases": ["Half Bottle", "Half", "Demi-bouteille"] },
+      { "rank": 3, "answer": "Standard", "aliases": ["Bottle", "Standard Bottle", "Standard 750ml"] },
+      { "rank": 4, "answer": "Magnum" },
+      { "rank": 5, "answer": "Jeroboam", "aliases": ["Double Magnum"] },
+      { "rank": 6, "answer": "Rehoboam" },
+      { "rank": 7, "answer": "Methuselah", "aliases": ["Imperial"] },
+      { "rank": 8, "answer": "Salmanazar" },
+      { "rank": 9, "answer": "Balthazar" },
+      { "rank": 10, "answer": "Nebuchadnezzar" }
+    ]
+  }
+]
