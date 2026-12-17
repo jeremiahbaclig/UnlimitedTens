@@ -34,11 +34,10 @@ npm test
 ```
 `src/data/questions.test.ts` runs `validateQuestions`, which checks ids, answer counts, ranks, required fields and ambiguous aliases.
 
-## Option groups (pick-from-list modal)
+## Option lists (pick-from-list modal)
 
-The "choose from a list" modal only offers answers relevant to the question. Add an optional
-`"optionGroup"` (e.g. `"us-states"`) to questions that share an answer universe. The modal
-then lists answers from every question in that group, plus any complete list defined for
-the group in `src/data/optionSets.json` (e.g. all 50 states). Questions without a group
-(or whose group has fewer than 25 options and no complete list) are padded with answers
-from the same category.
+The "choose from a list" modal shows the question's ten answers plus a larger list of valid
+candidates (up to 50) from `src/data/optionSets.json`, keyed by question `id` (or by a shared
+`"optionGroup"` such as `"us-states"`). Include the real top-ten answers' spelling exactly;
+only add entries that belong to the same kind of thing (e.g. only currencies for a currency
+question). If fewer than 50 exist, list all of them.

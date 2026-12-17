@@ -43,5 +43,6 @@ localStorage:
 
 ## Option scoping
 
-`engine/optionPool.ts` builds the picker list from the question's `optionGroup`, `data/optionSets.json`
-(complete lists), and a same-category fallback. Guessed answers are excluded; the list is sorted alphabetically.
+`engine/optionPool.ts` builds the picker list from the question's own answers plus the list in
+`data/optionSets.json` for its id or `optionGroup` (up to 50 valid candidates). It never borrows
+answers from other questions. Guessed answers are excluded; the list is sorted alphabetically.

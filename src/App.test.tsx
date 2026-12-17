@@ -100,7 +100,7 @@ describe('arcade flow', () => {
     await user.click(screen.getByRole('button', { name: /play/i }))
     await user.click(screen.getByRole('button', { name: /choose from a list/i }))
     const dialog = screen.getByRole('dialog', { name: /choose an answer/i })
-    expect(within(dialog).getAllByRole('button', { name: /^(Alpha|Bravo|Charlie|Delta|Echo|Foxtrot|Golf|Hotel|India|Juliet)[12]$/ })).toHaveLength(20)
+    expect(within(dialog).getAllByRole('button', { name: /^(Alpha|Bravo|Charlie|Delta|Echo|Foxtrot|Golf|Hotel|India|Juliet)[12]$/ })).toHaveLength(10)
     await user.type(within(dialog).getByLabelText('Filter options'), 'bravo')
     const title = screen.getByRole('heading', { level: 1 }).textContent!.replace('Title ', '')
     await user.click(within(dialog).getByRole('button', { name: `Bravo${title}` }))

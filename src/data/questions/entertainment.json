@@ -1,7 +1,6 @@
 [
   {
     "id": "entertainment-best-picture-winners",
-    "optionGroup": "films",
     "title": "Recent Best Picture Winners",
     "category": "Entertainment",
     "description": "Name the ten most recent Academy Award Best Picture winners from the 2015 to 2024 ceremonies, starting with the latest.",
@@ -23,7 +22,6 @@
   },
   {
     "id": "entertainment-first-mcu-films",
-    "optionGroup": "films",
     "title": "The First Ten Marvel Cinematic Universe Films",
     "category": "Entertainment",
     "description": "Name the first ten films of the Marvel Cinematic Universe, in release order.",
@@ -45,7 +43,6 @@
   },
   {
     "id": "entertainment-first-pixar-films",
-    "optionGroup": "films",
     "title": "The First Ten Pixar Films",
     "category": "Entertainment",
     "description": "Name the first ten feature films released by Pixar, in release order.",
@@ -67,7 +64,6 @@
   },
   {
     "id": "entertainment-taylor-swift-albums",
-    "optionGroup": "albums",
     "title": "Taylor Swift's First Ten Studio Albums",
     "category": "Entertainment",
     "description": "Name Taylor Swift's first ten studio albums, in release order.",
@@ -89,7 +85,6 @@
   },
   {
     "id": "entertainment-beatles-uk-albums",
-    "optionGroup": "albums",
     "title": "The Beatles' First Ten UK Studio Albums",
     "category": "Entertainment",
     "description": "Name the first ten UK studio albums by The Beatles, in release order.",
@@ -111,7 +106,6 @@
   },
   {
     "id": "entertainment-james-bond-films",
-    "optionGroup": "films",
     "title": "The First Ten James Bond Films",
     "category": "Entertainment",
     "description": "Name the first ten official Eon Productions James Bond films, in release order.",

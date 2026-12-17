@@ -1,7 +1,6 @@
 [
   {
     "id": "geography-largest-countries",
-    "optionGroup": "countries",
     "title": "Largest Countries by Total Area",
     "category": "Geography",
     "description": "Name the ten largest countries in the world by total area.",
@@ -23,7 +22,6 @@
   },
   {
     "id": "geography-smallest-countries",
-    "optionGroup": "countries",
     "title": "Smallest Countries by Area",
     "category": "Geography",
     "description": "Name the ten smallest sovereign countries in the world by area, starting with the smallest.",
@@ -215,7 +213,6 @@
   },
   {
     "id": "geography-south-american-countries-by-area",
-    "optionGroup": "countries",
     "title": "Largest South American Countries",
     "category": "Geography",
     "description": "Name the ten largest countries in South America by area.",
@@ -237,7 +234,6 @@
   },
   {
     "id": "geography-largest-african-countries",
-    "optionGroup": "countries",
     "title": "Largest African Countries by Area",
     "category": "Geography",
     "description": "Name the ten largest countries in Africa by area.",

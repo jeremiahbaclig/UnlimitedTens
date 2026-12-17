@@ -20,21 +20,20 @@ import { ResultsSummary } from '../components/ResultsSummary'
 
 interface Props {
   question: Question
-  pool?: Question[]
   onComplete: (round: HistoricalRound) => void
   onPlayAgain: () => void
   onHome: () => void
 }
 
-export function Game({ question, pool = [], onComplete, onPlayAgain, onHome }: Props) {
+export function Game({ question, onComplete, onPlayAgain, onHome }: Props) {
   const [game, setGame] = useState<GameState>(() => createGame(question))
   const status = getStatus(game)
   const found = foundRanks(game)
   const options = useMemo(() => {
     const done = game.question.answers.filter((a) => found.has(a.rank)).map((a) => a.answer)
-    return buildOptions(pool, game.question, [...game.guesses.map((g) => g.text), ...done], optionSets)
+    return buildOptions(game.question, [...game.guesses.map((g) => g.text), ...done], optionSets)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [pool, game.question, game.guesses])
+  }, [game.question, game.guesses])
   const remaining = remainingIncorrect(game)
   const finished = status !== 'playing'
   const round = finished ? toHistoricalRound(game) : null

@@ -15,6 +15,232 @@
     "Dwight D. Eisenhower", "John F. Kennedy", "Lyndon B. Johnson", "Richard Nixon", "Gerald Ford", "Jimmy Carter", "Ronald Reagan",
     "George H. W. Bush", "Bill Clinton", "George W. Bush", "Barack Obama", "Donald Trump", "Joe Biden"
   ],
-  "chinese-zodiac": ["Rat", "Ox", "Tiger", "Rabbit", "Dragon", "Snake", "Horse", "Goat", "Monkey", "Rooster", "Dog", "Pig"],
-  "western-zodiac": ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
+  "elements": [
+    "Hydrogen", "Helium", "Lithium", "Beryllium", "Boron", "Carbon", "Nitrogen", "Oxygen", "Fluorine", "Neon",
+    "Sodium", "Magnesium", "Aluminum", "Silicon", "Phosphorus", "Sulfur", "Chlorine", "Argon", "Potassium", "Calcium",
+    "Scandium", "Titanium", "Vanadium", "Chromium", "Manganese", "Iron", "Cobalt", "Nickel", "Copper", "Zinc",
+    "Gallium", "Germanium", "Arsenic", "Selenium", "Bromine", "Krypton", "Rubidium", "Strontium", "Yttrium", "Zirconium",
+    "Niobium", "Molybdenum", "Technetium", "Ruthenium", "Rhodium", "Palladium", "Silver", "Cadmium", "Indium", "Tin"
+  ],
+  "general-chinese-zodiac": ["Rat", "Ox", "Tiger", "Rabbit", "Dragon", "Snake", "Horse", "Goat", "Monkey", "Rooster", "Dog", "Pig"],
+  "general-western-zodiac": ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"],
+  "entertainment-best-picture-winners": [
+    "Oppenheimer", "Everything Everywhere All at Once", "CODA", "Nomadland", "Parasite", "Green Book", "The Shape of Water", "Moonlight", "Spotlight", "Birdman",
+    "12 Years a Slave", "Argo", "The Artist", "The King's Speech", "The Hurt Locker", "Slumdog Millionaire", "No Country for Old Men", "The Departed", "Crash", "Million Dollar Baby",
+    "The Lord of the Rings: The Return of the King", "Chicago", "A Beautiful Mind", "Gladiator", "American Beauty", "Shakespeare in Love", "Titanic", "The English Patient", "Braveheart", "Forrest Gump",
+    "Schindler's List", "Unforgiven", "The Silence of the Lambs", "Dances with Wolves", "Driving Miss Daisy", "Rain Man", "The Last Emperor", "Platoon", "Out of Africa", "Amadeus",
+    "Terms of Endearment", "Gandhi", "Chariots of Fire", "Ordinary People", "Kramer vs. Kramer", "The Deer Hunter", "Annie Hall", "Rocky", "One Flew Over the Cuckoo's Nest", "The Godfather"
+  ],
+  "entertainment-first-mcu-films": [
+    "Iron Man", "The Incredible Hulk", "Iron Man 2", "Thor", "Captain America: The First Avenger", "The Avengers", "Iron Man 3", "Thor: The Dark World", "Captain America: The Winter Soldier", "Guardians of the Galaxy",
+    "Avengers: Age of Ultron", "Ant-Man", "Captain America: Civil War", "Doctor Strange", "Guardians of the Galaxy Vol. 2", "Spider-Man: Homecoming", "Thor: Ragnarok", "Black Panther", "Avengers: Infinity War", "Ant-Man and the Wasp",
+    "Captain Marvel", "Avengers: Endgame", "Spider-Man: Far From Home", "Black Widow", "Shang-Chi and the Legend of the Ten Rings", "Eternals", "Spider-Man: No Way Home", "Doctor Strange in the Multiverse of Madness", "Thor: Love and Thunder", "Black Panther: Wakanda Forever",
+    "Ant-Man and the Wasp: Quantumania", "Guardians of the Galaxy Vol. 3", "The Marvels", "Deadpool & Wolverine", "Captain America: Brave New World", "Thunderbolts*", "The Fantastic Four: First Steps"
+  ],
+  "entertainment-first-pixar-films": [
+    "Toy Story", "A Bug's Life", "Toy Story 2", "Monsters, Inc.", "Finding Nemo", "The Incredibles", "Cars", "Ratatouille", "WALL-E", "Up",
+    "Toy Story 3", "Cars 2", "Brave", "Monsters University", "Inside Out", "The Good Dinosaur", "Finding Dory", "Cars 3", "Coco", "Incredibles 2",
+    "Toy Story 4", "Onward", "Soul", "Luca", "Turning Red", "Lightyear", "Elemental", "Inside Out 2", "Elio"
+  ],
+  "entertainment-james-bond-films": [
+    "Dr. No", "From Russia with Love", "Goldfinger", "Thunderball", "You Only Live Twice", "On Her Majesty's Secret Service", "Diamonds Are Forever", "Live and Let Die", "The Man with the Golden Gun", "The Spy Who Loved Me",
+    "Moonraker", "For Your Eyes Only", "Octopussy", "A View to a Kill", "The Living Daylights", "Licence to Kill", "GoldenEye", "Tomorrow Never Dies", "The World Is Not Enough", "Die Another Day",
+    "Casino Royale", "Quantum of Solace", "Skyfall", "Spectre", "No Time to Die", "Never Say Never Again"
+  ],
+  "entertainment-taylor-swift-albums": [
+    "Taylor Swift", "Fearless", "Speak Now", "Red", "1989", "Reputation", "Lover", "Folklore", "Evermore", "Midnights",
+    "The Tortured Poets Department", "The Life of a Showgirl", "Fearless (Taylor's Version)", "Red (Taylor's Version)", "Speak Now (Taylor's Version)", "1989 (Taylor's Version)",
+    "Beautiful Eyes", "Sounds of the Season: The Taylor Swift Holiday Collection"
+  ],
+  "entertainment-beatles-uk-albums": [
+    "Please Please Me", "With the Beatles", "A Hard Day's Night", "Beatles for Sale", "Help!", "Rubber Soul", "Revolver", "Sgt. Pepper's Lonely Hearts Club Band", "The Beatles", "Yellow Submarine",
+    "Abbey Road", "Let It Be", "Magical Mystery Tour", "Past Masters", "A Collection of Beatles Oldies", "Hey Jude", "Meet the Beatles!", "The Beatles' Second Album", "Yesterday and Today", "Beatles '65",
+    "Beatles VI", "Rarities", "Anthology 1", "Love", "Live at the BBC", "1"
+  ],
+  "entertainment-original-pokedex": [
+    "Bulbasaur", "Ivysaur", "Venusaur", "Charmander", "Charmeleon", "Charizard", "Squirtle", "Wartortle", "Blastoise", "Caterpie",
+    "Metapod", "Butterfree", "Weedle", "Kakuna", "Beedrill", "Pidgey", "Pidgeotto", "Pidgeot", "Rattata", "Raticate",
+    "Spearow", "Fearow", "Ekans", "Arbok", "Pikachu", "Raichu", "Sandshrew", "Sandslash", "Clefairy", "Clefable",
+    "Vulpix", "Ninetales", "Jigglypuff", "Wigglytuff", "Zubat", "Golbat", "Oddish", "Gloom", "Vileplume", "Paras",
+    "Parasect", "Venonat", "Venomoth", "Diglett", "Dugtrio", "Meowth", "Persian", "Psyduck", "Golduck", "Mankey"
+  ],
+  "food-wine-bottle-sizes": [
+    "Piccolo", "Demi", "Standard", "Magnum", "Jeroboam", "Rehoboam", "Methuselah", "Salmanazar", "Balthazar", "Nebuchadnezzar",
+    "Split", "Half Bottle", "Chopine", "Jennie", "Imperial", "Melchior", "Solomon", "Sovereign", "Primat", "Goliath", "Melchizedek", "Midas", "Clavelin"
+  ],
+  "general-common-us-surnames": [
+    "Smith", "Johnson", "Williams", "Brown", "Jones", "Garcia", "Miller", "Davis", "Rodriguez", "Martinez",
+    "Hernandez", "Lopez", "Gonzalez", "Wilson", "Anderson", "Thomas", "Taylor", "Moore", "Jackson", "Martin",
+    "Lee", "Perez", "Thompson", "White", "Harris", "Sanchez", "Clark", "Ramirez", "Lewis", "Robinson",
+    "Walker", "Young", "Allen", "King", "Wright", "Scott", "Torres", "Nguyen", "Hill", "Flores",
+    "Green", "Adams", "Nelson", "Baker", "Hall", "Rivera", "Campbell", "Mitchell", "Carter", "Roberts"
+  ],
+  "general-common-english-letters": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"],
+  "general-most-spoken-languages": [
+    "English", "Mandarin Chinese", "Hindi", "Spanish", "French", "Arabic", "Bengali", "Portuguese", "Russian", "Urdu",
+    "Indonesian", "German", "Japanese", "Nigerian Pidgin", "Marathi", "Telugu", "Turkish", "Tamil", "Cantonese", "Vietnamese",
+    "Wu Chinese", "Tagalog", "Korean", "Persian", "Javanese", "Egyptian Arabic", "Italian", "Thai", "Gujarati", "Swahili",
+    "Polish", "Ukrainian", "Punjabi", "Kannada", "Malayalam", "Dutch", "Romanian", "Greek", "Hausa", "Burmese",
+    "Swedish", "Hungarian", "Czech"
+  ],
+  "general-most-traded-currencies": [
+    "U.S. Dollar", "Euro", "Japanese Yen", "British Pound", "Chinese Yuan", "Australian Dollar", "Canadian Dollar", "Swiss Franc", "Hong Kong Dollar", "Singapore Dollar",
+    "Swedish Krona", "South Korean Won", "Norwegian Krone", "New Zealand Dollar", "Indian Rupee", "Mexican Peso", "Taiwan Dollar", "South African Rand", "Brazilian Real", "Danish Krone",
+    "Polish Zloty", "Thai Baht", "Israeli Shekel", "Czech Koruna", "Hungarian Forint", "Turkish Lira", "Russian Ruble", "Indonesian Rupiah", "Philippine Peso", "Malaysian Ringgit",
+    "Saudi Riyal", "UAE Dirham", "Chilean Peso", "Colombian Peso", "Argentine Peso", "Egyptian Pound", "Nigerian Naira", "Pakistani Rupee", "Vietnamese Dong", "Kuwaiti Dinar"
+  ],
+  "general-monopoly-first-squares": [
+    "GO", "Mediterranean Avenue", "Community Chest", "Baltic Avenue", "Income Tax", "Reading Railroad", "Oriental Avenue", "Chance", "Vermont Avenue", "Connecticut Avenue",
+    "Jail", "St. Charles Place", "Electric Company", "States Avenue", "Virginia Avenue", "Pennsylvania Railroad", "St. James Place", "Tennessee Avenue", "New York Avenue", "Free Parking",
+    "Kentucky Avenue", "Indiana Avenue", "Illinois Avenue", "B&O Railroad", "Atlantic Avenue", "Ventnor Avenue", "Water Works", "Marvin Gardens", "Go To Jail", "Pacific Avenue",
+    "North Carolina Avenue", "Pennsylvania Avenue", "Short Line", "Park Place", "Luxury Tax", "Boardwalk"
+  ],
+  "geography-largest-countries": [
+    "Russia", "Canada", "United States", "China", "Brazil", "Australia", "India", "Argentina", "Kazakhstan", "Algeria",
+    "Democratic Republic of the Congo", "Saudi Arabia", "Mexico", "Indonesia", "Sudan", "Libya", "Iran", "Mongolia", "Peru", "Chad",
+    "Niger", "Angola", "Mali", "South Africa", "Colombia", "Ethiopia", "Bolivia", "Mauritania", "Egypt", "Tanzania",
+    "Nigeria", "Venezuela", "Pakistan", "Namibia", "Mozambique", "Turkey", "Chile", "Zambia", "Myanmar", "Afghanistan",
+    "South Sudan", "France", "Somalia", "Central African Republic", "Ukraine", "Madagascar", "Botswana", "Kenya", "Yemen", "Thailand"
+  ],
+  "geography-smallest-countries": [
+    "Vatican City", "Monaco", "Nauru", "Tuvalu", "San Marino", "Liechtenstein", "Marshall Islands", "Saint Kitts and Nevis", "Maldives", "Malta",
+    "Grenada", "Saint Vincent and the Grenadines", "Barbados", "Antigua and Barbuda", "Seychelles", "Palau", "Andorra", "Saint Lucia", "Federated States of Micronesia", "Singapore",
+    "Tonga", "Dominica", "Bahrain", "Kiribati", "Sao Tome and Principe", "Comoros", "Mauritius", "Luxembourg", "Samoa", "Cape Verde",
+    "Trinidad and Tobago", "Brunei", "Cyprus", "Lebanon", "Jamaica", "Gambia", "Qatar", "Vanuatu", "Bahamas", "Montenegro",
+    "Eswatini", "Fiji", "Kuwait", "Timor-Leste", "Slovenia", "Israel", "El Salvador", "Belize", "Djibouti"
+  ],
+  "geography-south-american-countries-by-area": [
+    "Brazil", "Argentina", "Peru", "Colombia", "Bolivia", "Venezuela", "Chile", "Paraguay", "Ecuador", "Guyana", "Uruguay", "Suriname"
+  ],
+  "geography-largest-african-countries": [
+    "Algeria", "Democratic Republic of the Congo", "Sudan", "Libya", "Chad", "Niger", "Angola", "Mali", "South Africa", "Ethiopia",
+    "Mauritania", "Egypt", "Tanzania", "Nigeria", "Namibia", "Mozambique", "Zambia", "South Sudan", "Somalia", "Central African Republic",
+    "Madagascar", "Botswana", "Kenya", "Cameroon", "Morocco", "Zimbabwe", "Republic of the Congo", "Ivory Coast", "Burkina Faso", "Gabon",
+    "Guinea", "Uganda", "Ghana", "Senegal", "Tunisia", "Malawi", "Eritrea", "Benin", "Liberia", "Sierra Leone",
+    "Togo", "Guinea-Bissau", "Lesotho", "Equatorial Guinea", "Burundi", "Rwanda", "Djibouti", "Eswatini", "Gambia"
+  ],
+  "geography-largest-islands": [
+    "Greenland", "New Guinea", "Borneo", "Madagascar", "Baffin Island", "Sumatra", "Honshu", "Victoria Island", "Great Britain", "Ellesmere Island",
+    "Sulawesi", "South Island", "Java", "North Island", "Luzon", "Newfoundland", "Cuba", "Iceland", "Mindanao", "Ireland",
+    "Hokkaido", "Hispaniola", "Sakhalin", "Banks Island", "Sri Lanka", "Devon Island", "Tasmania", "Berkner Island", "Alexander Island", "Tierra del Fuego",
+    "Severny Island", "Axel Heiberg Island", "Melville Island", "Southampton Island", "Marajó", "Spitsbergen", "Kyushu", "Hainan", "Taiwan", "Prince of Wales Island",
+    "Vancouver Island", "Sicily", "Somerset Island", "Sardinia", "Shikoku", "New Caledonia"
+  ],
+  "geography-highest-mountains": [
+    "Mount Everest", "K2", "Kangchenjunga", "Lhotse", "Makalu", "Cho Oyu", "Dhaulagiri", "Manaslu", "Nanga Parbat", "Annapurna",
+    "Gasherbrum I", "Broad Peak", "Gasherbrum II", "Shishapangma", "Gyachung Kang", "Gasherbrum III", "Annapurna II", "Gasherbrum IV", "Himalchuli", "Distaghil Sar",
+    "Ngadi Chuli", "Nuptse", "Khunyang Chhish", "Masherbrum", "Nanda Devi", "Chomo Lonzo", "Batura Sar", "Rakaposhi", "Namcha Barwa", "Kanjut Sar",
+    "Kamet", "Dhaulagiri II", "Saltoro Kangri", "Jannu", "Tirich Mir", "Molamenqing", "Gurla Mandhata", "Saser Kangri", "Chogolisa", "Kongur Tagh",
+    "Shispare", "Trivor", "Gangkhar Puensum", "Annapurna III", "Skyang Kangri", "Changtse", "Kula Kangri", "Kongur Tiube", "Mamostong Kangri"
+  ],
+  "geography-largest-lakes": [
+    "Caspian Sea", "Lake Superior", "Lake Victoria", "Lake Huron", "Lake Michigan", "Lake Tanganyika", "Lake Baikal", "Great Bear Lake", "Lake Malawi", "Great Slave Lake",
+    "Lake Erie", "Lake Winnipeg", "Lake Ontario", "Lake Ladoga", "Lake Balkhash", "Lake Vostok", "Lake Onega", "Lake Titicaca", "Lake Nicaragua", "Lake Athabasca",
+    "Lake Turkana", "Reindeer Lake", "Lake Eyre", "Issyk-Kul", "Lake Urmia", "Lake Torrens", "Lake Vänern", "Lake Winnipegosis", "Lake Albert", "Lake Mweru",
+    "Lake Nipigon", "Lake Manitoba", "Lake Taymyr", "Lake Khanka", "Lake Peipus", "Lake Van", "Lake Chad", "Lake Maracaibo", "Lake Poyang", "Lake Dongting"
+  ],
+  "geography-largest-us-cities": [
+    "New York City", "Los Angeles", "Chicago", "Houston", "Phoenix", "Philadelphia", "San Antonio", "San Diego", "Dallas", "San Jose",
+    "Austin", "Jacksonville", "Fort Worth", "Columbus", "Charlotte", "San Francisco", "Indianapolis", "Seattle", "Denver", "Washington D.C.",
+    "Boston", "El Paso", "Nashville", "Detroit", "Oklahoma City", "Portland", "Las Vegas", "Memphis", "Louisville", "Baltimore",
+    "Milwaukee", "Albuquerque", "Tucson", "Fresno", "Sacramento", "Mesa", "Atlanta", "Kansas City", "Colorado Springs", "Omaha",
+    "Raleigh", "Miami", "Virginia Beach", "Long Beach", "Oakland", "Minneapolis", "Bakersfield", "Tulsa", "Tampa", "Arlington"
+  ],
+  "geography-largest-national-parks": [
+    "Wrangell-St. Elias", "Gates of the Arctic", "Denali", "Katmai", "Death Valley", "Glacier Bay", "Lake Clark", "Yellowstone", "Kobuk Valley", "Everglades",
+    "Grand Canyon", "Glacier", "Olympic", "Big Bend", "Joshua Tree", "Yosemite", "Isle Royale", "Kings Canyon", "Mount Rainier", "Great Smoky Mountains",
+    "Sequoia", "Redwood", "Shenandoah", "Canyonlands", "Grand Teton", "Rocky Mountain", "Theodore Roosevelt", "Capitol Reef", "Mesa Verde", "Zion",
+    "Arches", "Bryce Canyon", "Acadia", "Petrified Forest", "Badlands", "Carlsbad Caverns", "Crater Lake", "North Cascades", "Voyageurs", "Great Basin",
+    "Saguaro", "Guadalupe Mountains", "Hawaii Volcanoes", "Great Sand Dunes", "Congaree", "Mammoth Cave", "Dry Tortugas", "Biscayne", "Haleakalā", "Black Canyon of the Gunnison"
+  ],
+  "geography-largest-canadian-cities": [
+    "Toronto", "Montreal", "Calgary", "Ottawa", "Edmonton", "Winnipeg", "Mississauga", "Vancouver", "Brampton", "Hamilton",
+    "Surrey", "Quebec City", "Halifax", "Laval", "London", "Markham", "Vaughan", "Gatineau", "Saskatoon", "Longueuil",
+    "Kitchener", "Burnaby", "Windsor", "Regina", "Richmond", "Richmond Hill", "Oakville", "Burlington", "Greater Sudbury", "Sherbrooke",
+    "Oshawa", "Saguenay", "Lévis", "Barrie", "Abbotsford", "Coquitlam", "St. Catharines", "Trois-Rivières", "Guelph", "Cambridge",
+    "Whitby", "Kelowna", "Kingston", "Ajax", "Langley", "Saanich", "Milton", "Terrebonne", "Thunder Bay", "Waterloo"
+  ],
+  "history-crewed-apollo-missions": [
+    "Apollo 1", "Apollo 7", "Apollo 8", "Apollo 9", "Apollo 10", "Apollo 11", "Apollo 12", "Apollo 13", "Apollo 14", "Apollo 15", "Apollo 16", "Apollo 17"
+  ],
+  "history-first-roman-emperors": [
+    "Augustus", "Tiberius", "Caligula", "Claudius", "Nero", "Galba", "Otho", "Vitellius", "Vespasian", "Titus",
+    "Domitian", "Nerva", "Trajan", "Hadrian", "Antoninus Pius", "Marcus Aurelius", "Lucius Verus", "Commodus", "Pertinax", "Didius Julianus",
+    "Septimius Severus", "Caracalla", "Geta", "Macrinus", "Elagabalus", "Severus Alexander", "Maximinus Thrax", "Gordian I", "Gordian II", "Pupienus",
+    "Balbinus", "Gordian III", "Philip the Arab", "Decius", "Trebonianus Gallus", "Valerian", "Gallienus", "Claudius Gothicus", "Aurelian", "Probus",
+    "Diocletian", "Constantine the Great", "Constantius II", "Julian", "Valentinian I", "Valens", "Theodosius I", "Honorius", "Justinian I"
+  ],
+  "history-first-post-conquest-english-monarchs": [
+    "William I", "William II", "Henry I", "Stephen", "Henry II", "Richard I", "John", "Henry III", "Edward I", "Edward II",
+    "Edward III", "Richard II", "Henry IV", "Henry V", "Henry VI", "Edward IV", "Edward V", "Richard III", "Henry VII", "Henry VIII",
+    "Edward VI", "Mary I", "Elizabeth I", "James I", "Charles I", "Charles II", "James II", "William III", "Mary II", "Anne",
+    "George I", "George II", "George III", "George IV", "William IV", "Victoria", "Edward VII", "George V", "Edward VIII", "George VI",
+    "Elizabeth II", "Charles III"
+  ],
+  "science-largest-moons": [
+    "Ganymede", "Titan", "Callisto", "Io", "Moon", "Europa", "Triton", "Titania", "Rhea", "Oberon",
+    "Iapetus", "Charon", "Umbriel", "Ariel", "Dione", "Tethys", "Enceladus", "Miranda", "Proteus", "Mimas",
+    "Hyperion", "Phoebe", "Janus", "Epimetheus", "Prometheus", "Pandora", "Nereid", "Larissa", "Galatea", "Despina",
+    "Amalthea", "Himalia", "Puck", "Elara", "Phobos", "Deimos", "Atlas", "Pan", "Telesto", "Calypso",
+    "Helene", "Pasiphae", "Sinope", "Lysithea", "Carme", "Ananke", "Leda", "Thebe", "Adrastea", "Metis"
+  ],
+  "science-largest-solar-system-bodies": [
+    "Sun", "Jupiter", "Saturn", "Uranus", "Neptune", "Earth", "Venus", "Mars", "Ganymede", "Titan",
+    "Mercury", "Callisto", "Io", "Moon", "Europa", "Triton", "Pluto", "Eris", "Titania", "Rhea",
+    "Oberon", "Iapetus", "Charon", "Makemake", "Haumea", "Gonggong", "Umbriel", "Ariel", "Dione", "Quaoar",
+    "Tethys", "Sedna", "Ceres", "Orcus", "Salacia", "Vesta", "Pallas"
+  ],
+  "science-mohs-scale": [
+    "Talc", "Gypsum", "Calcite", "Fluorite", "Apatite", "Orthoclase", "Quartz", "Topaz", "Corundum", "Diamond",
+    "Pyrite", "Galena", "Hematite", "Magnetite", "Beryl", "Garnet", "Tourmaline", "Olivine", "Mica", "Halite",
+    "Malachite", "Graphite", "Sphalerite", "Zircon", "Turquoise", "Opal", "Jade", "Amethyst", "Feldspar", "Hornblende"
+  ],
+  "science-geologic-periods": [
+    "Quaternary", "Neogene", "Paleogene", "Cretaceous", "Jurassic", "Triassic", "Permian", "Carboniferous", "Devonian", "Silurian", "Ordovician", "Cambrian"
+  ],
+  "sports-mlb-career-home-runs": [
+    "Barry Bonds", "Hank Aaron", "Babe Ruth", "Albert Pujols", "Alex Rodriguez", "Willie Mays", "Ken Griffey Jr.", "Jim Thome", "Sammy Sosa", "Frank Robinson",
+    "Mark McGwire", "Harmon Killebrew", "Rafael Palmeiro", "Reggie Jackson", "Manny Ramirez", "Mike Schmidt", "David Ortiz", "Mickey Mantle", "Jimmie Foxx", "Willie McCovey",
+    "Frank Thomas", "Ted Williams", "Ernie Banks", "Eddie Mathews", "Mel Ott", "Gary Sheffield", "Eddie Murray", "Lou Gehrig", "Fred McGriff", "Stan Musial",
+    "Willie Stargell", "Dave Winfield", "Carlos Delgado", "Adam Dunn", "Miguel Cabrera", "Albert Belle", "Andre Dawson", "Juan Gonzalez", "Carl Yastrzemski", "Jose Canseco",
+    "Dave Kingman", "Andruw Jones", "Cal Ripken Jr."
+  ],
+  "sports-summer-olympic-hosts": [
+    "Paris", "Tokyo", "Rio de Janeiro", "London", "Beijing", "Athens", "Sydney", "Atlanta", "Barcelona", "Seoul",
+    "Los Angeles", "Moscow", "Montreal", "Munich", "Mexico City", "Rome", "Melbourne", "Helsinki", "Amsterdam", "Stockholm",
+    "Antwerp", "Berlin", "St. Louis", "Brisbane"
+  ],
+  "sports-winter-olympic-hosts": [
+    "Milan Cortina", "Beijing", "Pyeongchang", "Sochi", "Vancouver", "Turin", "Salt Lake City", "Nagano", "Lillehammer", "Albertville",
+    "Calgary", "Sarajevo", "Lake Placid", "Innsbruck", "Grenoble", "Sapporo", "Squaw Valley", "Cortina d'Ampezzo", "Oslo", "St. Moritz",
+    "Garmisch-Partenkirchen", "Chamonix"
+  ],
+  "sports-world-cup-hosts": [
+    "Qatar", "Russia", "Brazil", "South Africa", "Germany", "South Korea and Japan", "France", "United States", "Italy", "Mexico",
+    "Uruguay", "Switzerland", "Sweden", "Chile", "England", "West Germany", "Argentina", "Spain"
+  ],
+  "sports-chess-world-champions": [
+    "Wilhelm Steinitz", "Emanuel Lasker", "José Raúl Capablanca", "Alexander Alekhine", "Max Euwe", "Mikhail Botvinnik", "Vasily Smyslov", "Mikhail Tal", "Tigran Petrosian", "Boris Spassky",
+    "Bobby Fischer", "Anatoly Karpov", "Garry Kasparov", "Vladimir Kramnik", "Viswanathan Anand", "Veselin Topalov", "Magnus Carlsen", "Ding Liren", "Gukesh Dommaraju",
+    "Paul Morphy", "Hikaru Nakamura", "Fabiano Caruana", "Mikhail Chigorin", "Akiba Rubinstein", "Aron Nimzowitsch", "Paul Keres", "David Bronstein", "Viktor Korchnoi", "Bent Larsen"
+  ],
+  "technology-windows-versions": [
+    "Windows 95", "Windows 98", "Windows 2000", "Windows Me", "Windows XP", "Windows Vista", "Windows 7", "Windows 8", "Windows 10", "Windows 11",
+    "Windows 1.0", "Windows 2.0", "Windows 3.0", "Windows 3.1", "Windows 3.11", "Windows NT 3.1", "Windows NT 3.51", "Windows NT 4.0", "Windows 8.1", "Windows Server 2003", "Windows CE"
+  ],
+  "technology-android-desserts": [
+    "Cupcake", "Donut", "Eclair", "Froyo", "Gingerbread", "Honeycomb", "Ice Cream Sandwich", "Jelly Bean", "KitKat", "Lollipop",
+    "Marshmallow", "Nougat", "Oreo", "Pie", "Android 10", "Android 11", "Android 12", "Android 13", "Android 14", "Android 15",
+    "Snow Cone", "Tiramisu", "Upside Down Cake", "Vanilla Ice Cream"
+  ],
+  "technology-macos-big-cats": [
+    "Cheetah", "Puma", "Jaguar", "Panther", "Tiger", "Leopard", "Snow Leopard", "Lion", "Mountain Lion", "Mavericks",
+    "Yosemite", "El Capitan", "Sierra", "High Sierra", "Mojave", "Catalina", "Big Sur", "Monterey", "Ventura", "Sonoma",
+    "Sequoia", "Tahoe", "Mac OS 9", "Mac OS 8", "System 7", "Rhapsody", "Copland"
+  ],
+  "technology-qwerty-top-row": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"],
+  "technology-powers-of-two": [
+    "1", "2", "4", "8", "16", "32", "64", "128", "256", "512", "1024", "2048", "4096", "8192", "16384", "32768", "65536",
+    "131072", "262144", "524288", "1048576", "2097152", "4194304", "8388608", "16777216", "33554432"
+  ]
 }

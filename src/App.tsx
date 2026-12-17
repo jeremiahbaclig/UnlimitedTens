@@ -64,7 +64,7 @@ export default function App({ questions = allQuestions }: { questions?: Question
         {view.name === 'home' && (
           <Home history={history} onPlay={play} onOpenRound={(id) => setView({ name: 'round', id, from: 'home' })} onStats={() => setView({ name: 'stats' })} />
         )}
-        {view.name === 'game' && <Game key={view.key} question={view.question} pool={questions} onComplete={complete} onPlayAgain={play} onHome={home} />}
+        {view.name === 'game' && <Game key={view.key} question={view.question} onComplete={complete} onPlayAgain={play} onHome={home} />}
         {view.name === 'round' &&
           (openRound ? <HistoricalResults round={openRound} onBack={home} /> : <p>Round not found.</p>)}
         {view.name === 'stats' && <Statistics history={history} onBack={home} />}

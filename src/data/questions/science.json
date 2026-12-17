@@ -1,7 +1,6 @@
 [
   {
     "id": "science-largest-moons",
-    "optionGroup": "solar-system",
     "title": "Largest Moons in the Solar System",
     "category": "Science",
     "description": "Name the ten largest natural satellites in the Solar System.",
@@ -23,7 +22,6 @@
   },
   {
     "id": "science-largest-solar-system-bodies",
-    "optionGroup": "solar-system",
     "title": "Largest Bodies in the Solar System",
     "category": "Science",
     "description": "Name the ten largest bodies in the Solar System, counting the Sun, planets and moons.",

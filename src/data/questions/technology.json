@@ -1,7 +1,6 @@
 [
   {
     "id": "technology-windows-versions",
-    "optionGroup": "software-versions",
     "title": "Windows Versions Since 1995",
     "category": "Technology",
     "description": "Name the ten consumer versions of Microsoft Windows from Windows 95 to Windows 11, in release order.",
@@ -23,7 +22,6 @@
   },
   {
     "id": "technology-android-desserts",
-    "optionGroup": "software-versions",
     "title": "Android's Dessert-Named Versions",
     "category": "Technology",
     "description": "Name the first ten Android versions that used dessert code names, in release order.",
@@ -45,7 +43,6 @@
   },
   {
     "id": "technology-macos-big-cats",
-    "optionGroup": "software-versions",
     "title": "The First Ten Mac OS X Releases",
     "category": "Technology",
     "description": "Name the first ten releases of Mac OS X by their code names, in release order.",
